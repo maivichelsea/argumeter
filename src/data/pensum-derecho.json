@@ -1,0 +1,130 @@
+{
+  "programa": "Derecho",
+  "universidad": "Universidad del Atlántico",
+  "plan": "Derecho 2020",
+  "semestres": [
+    {
+      "semestre": 1,
+      "materias": [
+        { "codigo": "65110", "nombre": "Introducción al Derecho", "creditos": 3, "prerrequisitos": [] },
+        { "codigo": "65111", "nombre": "Derecho Civil Personas", "creditos": 3, "prerrequisitos": [] },
+        { "codigo": "65112", "nombre": "Derecho Romano", "creditos": 2, "prerrequisitos": [] },
+        { "codigo": "65164", "nombre": "Lectura y Escritura Crítica", "creditos": 2, "prerrequisitos": [] },
+        { "codigo": "52150", "nombre": "Historia de las Doctrinas Económicas", "creditos": 2, "prerrequisitos": [] },
+        { "codigo": "63130", "nombre": "Metodología I", "creditos": 2, "prerrequisitos": [] },
+        { "codigo": "63131", "nombre": "Sociología", "creditos": 2, "prerrequisitos": [] }
+      ]
+    },
+    {
+      "semestre": 2,
+      "materias": [
+        { "codigo": "65114", "nombre": "Derecho Constitucional General", "creditos": 3, "prerrequisitos": [] },
+        { "codigo": "65115", "nombre": "Teoría de los Derechos Reales", "creditos": 3, "prerrequisitos": ["65111"] },
+        { "codigo": "65113", "nombre": "Teoría del Derecho", "creditos": 2, "prerrequisitos": ["65110"] },
+        { "codigo": "52151", "nombre": "Economía Política", "creditos": 2, "prerrequisitos": [] },
+        { "codigo": "60170", "nombre": "Lógica", "creditos": 2, "prerrequisitos": [] },
+        { "codigo": "63132", "nombre": "Metodología II", "creditos": 2, "prerrequisitos": ["63130"] }
+      ]
+    },
+    {
+      "semestre": 3,
+      "materias": [
+        { "codigo": "65116", "nombre": "Derecho Civil Obligaciones I", "creditos": 2, "prerrequisitos": ["65115"] },
+        { "codigo": "65118", "nombre": "Derecho Comercial General", "creditos": 2, "prerrequisitos": ["65115"] },
+        { "codigo": "65117", "nombre": "Derecho Constitucional Colombiano I", "creditos": 2, "prerrequisitos": ["65114"] },
+        { "codigo": "65120", "nombre": "Derecho Penal General I", "creditos": 2, "prerrequisitos": [] },
+        { "codigo": "65121", "nombre": "Seminario Técnicas de Análisis Sociojurídicas", "creditos": 2, "prerrequisitos": [] },
+        { "codigo": "65122", "nombre": "Teoría General del Proceso", "creditos": 2, "prerrequisitos": [] },
+        { "codigo": "65119", "nombre": "Teoría General del Trabajo Humano y Relación del Trabajo", "creditos": 2, "prerrequisitos": [] },
+        { "codigo": "60171", "nombre": "Ética", "creditos": 2, "prerrequisitos": ["60170"] }
+      ]
+    },
+    {
+      "semestre": 4,
+      "materias": [
+        { "codigo": "65123", "nombre": "Derecho Civil Obligaciones II", "creditos": 2, "prerrequisitos": ["65116"] },
+        { "codigo": "65126", "nombre": "Derecho Comercial Sociedades", "creditos": 3, "prerrequisitos": ["65118"] },
+        { "codigo": "65124", "nombre": "Derecho Constitucional Colombiano II", "creditos": 2, "prerrequisitos": ["65117"] },
+        { "codigo": "65128", "nombre": "Derecho de la Familia, la Infancia y la Adolescencia", "creditos": 3, "prerrequisitos": ["65111"] },
+        { "codigo": "65130", "nombre": "Derecho Penal General II", "creditos": 2, "prerrequisitos": ["65120"] },
+        { "codigo": "65127", "nombre": "Derecho Procesal Civil I", "creditos": 2, "prerrequisitos": [] },
+        { "codigo": "65129", "nombre": "Mecanismos Alternos de Conflictos", "creditos": 2, "prerrequisitos": [] },
+        { "codigo": "65125", "nombre": "Relaciones y Conflictos Individuales de Trabajo", "creditos": 2, "prerrequisitos": ["65119"] }
+      ]
+    },
+    {
+      "semestre": 5,
+      "materias": [
+        { "codigo": "65131", "nombre": "Contratos Civiles y Comerciales I", "creditos": 2, "prerrequisitos": ["65116"] },
+        { "codigo": "65133", "nombre": "Derecho Administrativo General y Colombiano", "creditos": 4, "prerrequisitos": ["65124"] },
+        { "codigo": "65132", "nombre": "Derecho Concursal", "creditos": 2, "prerrequisitos": ["65126"] },
+        { "codigo": "65137", "nombre": "Derecho Penal Especial I", "creditos": 2, "prerrequisitos": ["65130"] },
+        { "codigo": "65135", "nombre": "Derecho Procesal Civil II", "creditos": 2, "prerrequisitos": ["65127"] },
+        { "codigo": "65136", "nombre": "Interpretación y Argumentación Jurídica I", "creditos": 2, "prerrequisitos": ["60170"] },
+        { "codigo": "65134", "nombre": "Relaciones y Conflictos Colectivos de Trabajo", "creditos": 3, "prerrequisitos": ["65125"] }
+      ]
+    },
+    {
+      "semestre": 6,
+      "materias": [
+        { "codigo": "65138", "nombre": "Contratos Civiles y Comerciales II", "creditos": 2, "prerrequisitos": ["65131"] },
+        { "codigo": "65145", "nombre": "Derecho Administrativo Especial (Administrativo Laboral y Disciplinario)", "creditos": 2, "prerrequisitos": ["65133"] },
+        { "codigo": "65139", "nombre": "Derecho Penal Especial II", "creditos": 2, "prerrequisitos": ["65137"] },
+        { "codigo": "65141", "nombre": "Derecho Procesal Administrativo", "creditos": 3, "prerrequisitos": ["65133"] },
+        { "codigo": "65143", "nombre": "Derecho Procesal Penal", "creditos": 2, "prerrequisitos": [] },
+        { "codigo": "65142", "nombre": "Interpretación y Argumentación II", "creditos": 2, "prerrequisitos": ["65136"] },
+        { "codigo": "65144", "nombre": "Resolución de Conflictos de Trabajo y Seguridad Social", "creditos": 2, "prerrequisitos": ["65125"] },
+        { "codigo": "65140", "nombre": "Sistemas Integrales de Seguridad Social", "creditos": 3, "prerrequisitos": [] }
+      ]
+    },
+    {
+      "semestre": 7,
+      "materias": [
+        { "codigo": "65147", "nombre": "Consultorio Jurídico y Conciliación I", "creditos": 2, "prerrequisitos": ["65135", "65143", "65141", "65139"] },
+        { "codigo": "65149", "nombre": "Derecho Ambiental", "creditos": 2, "prerrequisitos": [] },
+        { "codigo": "65150", "nombre": "Derecho Comercial Títulos Valores", "creditos": 2, "prerrequisitos": ["65132"] },
+        { "codigo": "65148", "nombre": "Derecho Internacional", "creditos": 3, "prerrequisitos": ["65132"] },
+        { "codigo": "65146", "nombre": "Derecho Marítimo y Portuario", "creditos": 3, "prerrequisitos": ["65138"] },
+        { "codigo": "65152", "nombre": "Derechos Humanos y Derecho Internacional Humanitario", "creditos": 2, "prerrequisitos": [] },
+        { "codigo": "65151", "nombre": "Teoría de la Prueba", "creditos": 2, "prerrequisitos": ["65135", "65143", "65141", "65139"] }
+      ]
+    },
+    {
+      "semestre": 8,
+      "materias": [
+        { "codigo": "65155", "nombre": "Consultorio Jurídico y Conciliación II", "creditos": 2, "prerrequisitos": ["65147"] },
+        { "codigo": "65156", "nombre": "Contratación Internacional", "creditos": 2, "prerrequisitos": [] },
+        { "codigo": "65158", "nombre": "Criminología", "creditos": 2, "prerrequisitos": ["65139"] },
+        { "codigo": "65159", "nombre": "Deontología Jurídica y Responsabilidad Profesional", "creditos": 2, "prerrequisitos": ["60171"] },
+        { "codigo": "65153", "nombre": "Derecho Civil Sucesiones", "creditos": 3, "prerrequisitos": ["65128"] },
+        { "codigo": "65154", "nombre": "Derecho Tributario", "creditos": 2, "prerrequisitos": ["65133"] },
+        { "codigo": "60172", "nombre": "Filosofía del Derecho", "creditos": 3, "prerrequisitos": ["65142"] },
+        { "codigo": "65157", "nombre": "Regímenes de la Administración Pública: Servicios Públicos", "creditos": 2, "prerrequisitos": [] }
+      ]
+    },
+    {
+      "semestre": 9,
+      "materias": [
+        { "codigo": "65160", "nombre": "Consultorio Jurídico y Conciliación III", "creditos": 2, "prerrequisitos": ["65155"] },
+        { "codigo": "65902", "nombre": "Electiva de Profundización (Ejercicio Autónomo I)", "creditos": 3, "prerrequisitos": [] },
+        { "codigo": "65903", "nombre": "Electiva de Profundización (Gestión Judicial I)", "creditos": 2, "prerrequisitos": [] },
+        { "codigo": "65904", "nombre": "Electiva de Profundización (Gestión Pública I)", "creditos": 2, "prerrequisitos": [] },
+        { "codigo": "65901", "nombre": "Electiva de Profundización (Historia del Derecho)", "creditos": 2, "prerrequisitos": [] },
+        { "codigo": "65900", "nombre": "Electiva de Profundización (Práctica y Clínica)", "creditos": 3, "prerrequisitos": [] },
+        { "codigo": "65161", "nombre": "Seminario de Investigación I", "creditos": 2, "prerrequisitos": [] }
+      ]
+    },
+    {
+      "semestre": 10,
+      "materias": [
+        { "codigo": "65162", "nombre": "Consultorio Jurídico y Conciliación IV", "creditos": 2, "prerrequisitos": [] },
+        { "codigo": "65908", "nombre": "Electiva de Profundización (Eje Transversal)", "creditos": 3, "prerrequisitos": [] },
+        { "codigo": "65905", "nombre": "Electiva de Profundización (Ejercicio Autónomo II)", "creditos": 2, "prerrequisitos": [] },
+        { "codigo": "65909", "nombre": "Electiva de Profundización en Filosofía del Derecho", "creditos": 2, "prerrequisitos": [] },
+        { "codigo": "65906", "nombre": "Electiva de Profundización (Gestión Judicial II)", "creditos": 2, "prerrequisitos": [] },
+        { "codigo": "65907", "nombre": "Electiva de Profundización (Gestión Pública II)", "creditos": 2, "prerrequisitos": [] },
+        { "codigo": "65163", "nombre": "Seminario de Investigación II", "creditos": 2, "prerrequisitos": [] }
+      ]
+    }
+  ]
+}

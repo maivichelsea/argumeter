@@ -1,0 +1,8983 @@
+{
+ "period": "2027-1",
+ "source": "reporte-2026-1.pdf",
+ "generatedAt": "2026-12-07T01:52:30.576Z",
+ "subjects": [
+  {
+   "code": "13708",
+   "name": "Fotografia Basica",
+   "semester": 1,
+   "isElective": true,
+   "groups": [
+    {
+     "number": "13",
+     "sessions": [
+      {
+       "day": "Mar",
+       "start": "13:30",
+       "end": "15:30",
+       "room": "E.FOTOGRAFIA",
+       "campus": "Sede Centro"
+      }
+     ],
+     "teacher": null
+    },
+    {
+     "number": "14",
+     "sessions": [
+      {
+       "day": "Lun",
+       "start": "07:30",
+       "end": "09:30",
+       "room": "E.FOTOGRAFIA",
+       "campus": "Sede Centro"
+      }
+     ],
+     "teacher": null
+    }
+   ],
+   "periods": [
+    1,
+    2,
+    3
+   ],
+   "electiveCategories": [
+    "Electiva de Contexto I",
+    "Electiva de Contexto II",
+    "Electiva de Contexto III"
+   ]
+  },
+  {
+   "code": "13755",
+   "name": "Historia del Arte Antiguo",
+   "semester": 1,
+   "isElective": true,
+   "groups": [
+    {
+     "number": "1",
+     "sessions": [
+      {
+       "day": "Vie",
+       "start": "06:30",
+       "end": "08:30",
+       "room": "P1"
+      }
+     ],
+     "teacher": null
+    },
+    {
+     "number": "13",
+     "sessions": [
+      {
+       "day": "Mié",
+       "start": "14:30",
+       "end": "16:30",
+       "room": "P1"
+      }
+     ],
+     "teacher": null
+    }
+   ],
+   "periods": [
+    1,
+    2,
+    3
+   ],
+   "electiveCategories": [
+    "Electiva de Contexto I",
+    "Electiva de Contexto II",
+    "Electiva de Contexto III"
+   ]
+  },
+  {
+   "code": "13756",
+   "name": "Historia del Arte Moderno",
+   "semester": 1,
+   "isElective": true,
+   "groups": [
+    {
+     "number": "1",
+     "sessions": [
+      {
+       "day": "Mié",
+       "start": "12:30",
+       "end": "14:30",
+       "room": "P2"
+      }
+     ],
+     "teacher": null
+    },
+    {
+     "number": "13",
+     "sessions": [
+      {
+       "day": "Vie",
+       "start": "08:30",
+       "end": "10:30",
+       "room": "P1"
+      }
+     ],
+     "teacher": null
+    }
+   ],
+   "periods": [
+    1,
+    2,
+    3
+   ],
+   "electiveCategories": [
+    "Electiva de Contexto I",
+    "Electiva de Contexto II",
+    "Electiva de Contexto III"
+   ]
+  },
+  {
+   "code": "14352",
+   "name": "Improvisacion Libre",
+   "semester": 1,
+   "isElective": true,
+   "groups": [
+    {
+     "number": "14",
+     "sessions": [
+      {
+       "day": "Vie",
+       "start": "15:30",
+       "end": "17:30",
+       "room": "ESTUD 2 SEDE 46",
+       "campus": "S. Bellas Artes K46 Ciac"
+      }
+     ],
+     "teacher": null
+    }
+   ],
+   "periods": [
+    1,
+    2,
+    3
+   ],
+   "electiveCategories": [
+    "Electiva de Contexto I",
+    "Electiva de Contexto II",
+    "Electiva de Contexto III"
+   ]
+  },
+  {
+   "code": "14353",
+   "name": "Teatro Musical",
+   "semester": 1,
+   "isElective": true,
+   "groups": [
+    {
+     "number": "13 SEDE PRADO BELLAS ARTES 68",
+     "sessions": [
+      {
+       "day": "Mié",
+       "start": "17:30",
+       "end": "19:30",
+       "room": "SLN 2 BLQ 2 AM"
+      }
+     ],
+     "teacher": null
+    }
+   ],
+   "periods": [
+    1,
+    2,
+    3
+   ],
+   "electiveCategories": [
+    "Electiva de Contexto I",
+    "Electiva de Contexto II",
+    "Electiva de Contexto III"
+   ]
+  },
+  {
+   "code": "14838",
+   "name": "Aproximacion a la Musica",
+   "semester": 1,
+   "isElective": true,
+   "groups": [
+    {
+     "number": "13",
+     "sessions": [
+      {
+       "day": "Lun",
+       "start": "08:30",
+       "end": "10:30",
+       "room": "405H"
+      }
+     ],
+     "teacher": null
+    },
+    {
+     "number": "14",
+     "sessions": [
+      {
+       "day": "Lun",
+       "start": "10:30",
+       "end": "12:30",
+       "room": "403H"
+      }
+     ],
+     "teacher": null
+    }
+   ],
+   "periods": [
+    1,
+    2,
+    3
+   ],
+   "electiveCategories": [
+    "Electiva de Contexto I",
+    "Electiva de Contexto II",
+    "Electiva de Contexto III"
+   ]
+  },
+  {
+   "code": "14839",
+   "name": "Musica y Arte en la Modernidad",
+   "semester": 1,
+   "isElective": true,
+   "groups": [
+    {
+     "number": "13",
+     "sessions": [
+      {
+       "day": "Mar",
+       "start": "06:30",
+       "end": "08:30",
+       "room": "104 (205 LIC MUSICA)",
+       "campus": "Acad. de Art. y Cult."
+      }
+     ],
+     "teacher": null
+    }
+   ],
+   "periods": [
+    1,
+    2,
+    3
+   ],
+   "electiveCategories": [
+    "Electiva de Contexto I",
+    "Electiva de Contexto II",
+    "Electiva de Contexto III"
+   ]
+  },
+  {
+   "code": "148820",
+   "name": "Carnavales y Contextos Musicales del Caribe Colombiano",
+   "semester": 1,
+   "isElective": true,
+   "groups": [
+    {
+     "number": "1",
+     "sessions": [
+      {
+       "day": "Vie",
+       "start": "06:30",
+       "end": "08:30",
+       "room": "108D"
+      }
+     ],
+     "teacher": null
+    },
+    {
+     "number": "13",
+     "sessions": [
+      {
+       "day": "Vie",
+       "start": "08:30",
+       "end": "10:30",
+       "room": "104H"
+      }
+     ],
+     "teacher": null
+    }
+   ],
+   "periods": [
+    1,
+    2,
+    3
+   ],
+   "electiveCategories": [
+    "Electiva de Contexto I",
+    "Electiva de Contexto II",
+    "Electiva de Contexto III"
+   ]
+  },
+  {
+   "code": "148821",
+   "name": "Teoría del Folklore Colombiano",
+   "semester": 1,
+   "isElective": true,
+   "groups": [
+    {
+     "number": "11",
+     "sessions": [
+      {
+       "day": "Jue",
+       "start": "16:30",
+       "end": "18:30",
+       "room": "108D"
+      }
+     ],
+     "teacher": null
+    },
+    {
+     "number": "13",
+     "sessions": [
+      {
+       "day": "Jue",
+       "start": "14:30",
+       "end": "16:30",
+       "room": "108D"
+      }
+     ],
+     "teacher": null
+    }
+   ],
+   "periods": [
+    1,
+    2,
+    3
+   ],
+   "electiveCategories": [
+    "Electiva de Contexto I",
+    "Electiva de Contexto II",
+    "Electiva de Contexto III"
+   ]
+  },
+  {
+   "code": "148823",
+   "name": "La Música del Caribe Colombiano en el Contexto Histórico Universal",
+   "semester": 1,
+   "isElective": true,
+   "groups": [
+    {
+     "number": "13",
+     "sessions": [
+      {
+       "day": "Lun",
+       "start": "10:30",
+       "end": "12:30",
+       "room": "402H"
+      }
+     ],
+     "teacher": null
+    }
+   ],
+   "periods": [
+    1,
+    2,
+    3
+   ],
+   "electiveCategories": [
+    "Electiva de Contexto I",
+    "Electiva de Contexto II",
+    "Electiva de Contexto III"
+   ]
+  },
+  {
+   "code": "14937",
+   "name": "Musica, Fiesta y Carnaval",
+   "semester": 1,
+   "isElective": true,
+   "groups": [
+    {
+     "number": "13",
+     "sessions": [
+      {
+       "day": "Mar",
+       "start": "08:30",
+       "end": "10:30",
+       "room": "P2"
+      }
+     ],
+     "teacher": null
+    }
+   ],
+   "periods": [
+    1,
+    2,
+    3
+   ],
+   "electiveCategories": [
+    "Electiva de Contexto I",
+    "Electiva de Contexto II",
+    "Electiva de Contexto III"
+   ]
+  },
+  {
+   "code": "14939",
+   "name": "Nociones Generales para Cantar",
+   "semester": 1,
+   "isElective": true,
+   "groups": [
+    {
+     "number": "13",
+     "sessions": [
+      {
+       "day": "Lun",
+       "start": "17:30",
+       "end": "19:30",
+       "room": "105 (206 LIC MUSICA)",
+       "campus": "Bellas Artes Sede K46"
+      }
+     ],
+     "teacher": null
+    },
+    {
+     "number": "14",
+     "sessions": [
+      {
+       "day": "Vie",
+       "start": "16:30",
+       "end": "18:30",
+       "room": "213H"
+      }
+     ],
+     "teacher": null
+    }
+   ],
+   "periods": [
+    1,
+    2,
+    3
+   ],
+   "electiveCategories": [
+    "Electiva de Contexto I",
+    "Electiva de Contexto II",
+    "Electiva de Contexto III"
+   ]
+  },
+  {
+   "code": "14942",
+   "name": "Historia Social de la Música en el Caribe Colombiano",
+   "semester": 1,
+   "isElective": true,
+   "groups": [
+    {
+     "number": "13",
+     "sessions": [
+      {
+       "day": "Mar",
+       "start": "06:30",
+       "end": "08:30",
+       "room": "P2"
+      }
+     ],
+     "teacher": null
+    }
+   ],
+   "periods": [
+    1,
+    2,
+    3
+   ],
+   "electiveCategories": [
+    "Electiva de Contexto I",
+    "Electiva de Contexto II",
+    "Electiva de Contexto III"
+   ]
+  },
+  {
+   "code": "15730",
+   "name": "Iniciacion al Teatro",
+   "semester": 1,
+   "isElective": true,
+   "groups": [
+    {
+     "number": "13",
+     "sessions": [
+      {
+       "day": "Vie",
+       "start": "06:30",
+       "end": "08:30",
+       "room": "201F DANZA"
+      }
+     ],
+     "teacher": null
+    }
+   ],
+   "periods": [
+    1,
+    2,
+    3
+   ],
+   "electiveCategories": [
+    "Electiva de Contexto I",
+    "Electiva de Contexto II",
+    "Electiva de Contexto III"
+   ]
+  },
+  {
+   "code": "16708",
+   "name": "Cuerpo, Movimiento y Desarrollo Humano",
+   "semester": 1,
+   "isElective": true,
+   "groups": [
+    {
+     "number": "13",
+     "sessions": [
+      {
+       "day": "Mié",
+       "start": "07:30",
+       "end": "09:30",
+       "room": "201F DANZA"
+      }
+     ],
+     "teacher": null
+    }
+   ],
+   "periods": [
+    1,
+    2,
+    3
+   ],
+   "electiveCategories": [
+    "Electiva de Contexto I",
+    "Electiva de Contexto II",
+    "Electiva de Contexto III"
+   ]
+  },
+  {
+   "code": "16722",
+   "name": "Danza Contemporanea",
+   "semester": 1,
+   "isElective": true,
+   "groups": [
+    {
+     "number": "13",
+     "sessions": [
+      {
+       "day": "Vie",
+       "start": "06:30",
+       "end": "08:30",
+       "room": "DANZA 1"
+      }
+     ],
+     "teacher": null
+    }
+   ],
+   "periods": [
+    1,
+    2,
+    3
+   ],
+   "electiveCategories": [
+    "Electiva de Contexto I",
+    "Electiva de Contexto II",
+    "Electiva de Contexto III"
+   ]
+  },
+  {
+   "code": "17703",
+   "name": "Desarrollo Urbano Accesible",
+   "semester": 1,
+   "isElective": true,
+   "groups": [
+    {
+     "number": "2",
+     "sessions": [
+      {
+       "day": "Mié",
+       "start": "16:30",
+       "end": "18:30",
+       "room": "102F"
+      }
+     ],
+     "teacher": null
+    }
+   ],
+   "periods": [
+    1,
+    2,
+    3
+   ],
+   "electiveCategories": [
+    "Electiva de Contexto I",
+    "Electiva de Contexto II",
+    "Electiva de Contexto III"
+   ]
+  },
+  {
+   "code": "17706",
+   "name": "Ciudad y Cultura",
+   "semester": 1,
+   "isElective": true,
+   "groups": [
+    {
+     "number": "13",
+     "sessions": [
+      {
+       "day": "Vie",
+       "start": "16:30",
+       "end": "18:30",
+       "room": "608D"
+      }
+     ],
+     "teacher": null
+    }
+   ],
+   "periods": [
+    1,
+    2,
+    3
+   ],
+   "electiveCategories": [
+    "Electiva de Contexto I",
+    "Electiva de Contexto II",
+    "Electiva de Contexto III"
+   ]
+  },
+  {
+   "code": "17708",
+   "name": "Urbanismo Lúdico",
+   "semester": 1,
+   "isElective": true,
+   "groups": [
+    {
+     "number": "11",
+     "sessions": [
+      {
+       "day": "Jue",
+       "start": "16:30",
+       "end": "18:30",
+       "room": "603D"
+      }
+     ],
+     "teacher": null
+    }
+   ],
+   "periods": [
+    1,
+    2,
+    3
+   ],
+   "electiveCategories": [
+    "Electiva de Contexto I",
+    "Electiva de Contexto II",
+    "Electiva de Contexto III"
+   ]
+  },
+  {
+   "code": "17715",
+   "name": "Laboratorio de Creatividad para Todos",
+   "semester": 1,
+   "isElective": true,
+   "groups": [
+    {
+     "number": "13",
+     "sessions": [
+      {
+       "day": "Lun",
+       "start": "14:30",
+       "end": "16:30"
+      }
+     ],
+     "teacher": null
+    }
+   ],
+   "periods": [
+    1,
+    2,
+    3
+   ],
+   "electiveCategories": [
+    "Electiva de Contexto I",
+    "Electiva de Contexto II",
+    "Electiva de Contexto III"
+   ]
+  },
+  {
+   "code": "17730",
+   "name": "Vivienda Propia",
+   "semester": 1,
+   "isElective": true,
+   "groups": [
+    {
+     "number": "12",
+     "sessions": [
+      {
+       "day": "Mié",
+       "start": "16:30",
+       "end": "18:30",
+       "room": "207D"
+      }
+     ],
+     "teacher": null
+    }
+   ],
+   "periods": [
+    1,
+    2,
+    3
+   ],
+   "electiveCategories": [
+    "Electiva de Contexto I",
+    "Electiva de Contexto II",
+    "Electiva de Contexto III"
+   ]
+  },
+  {
+   "code": "17743",
+   "name": "Patrimonio Cultural",
+   "semester": 1,
+   "isElective": true,
+   "groups": [
+    {
+     "number": "2",
+     "sessions": [
+      {
+       "day": "Mié",
+       "start": "16:30",
+       "end": "18:30",
+       "room": "406D"
+      }
+     ],
+     "teacher": null
+    }
+   ],
+   "periods": [
+    1,
+    2,
+    3
+   ],
+   "electiveCategories": [
+    "Electiva de Contexto I",
+    "Electiva de Contexto II",
+    "Electiva de Contexto III"
+   ]
+  },
+  {
+   "code": "17747",
+   "name": "Emprendimiento en Arquitectura y Urbanismo",
+   "semester": 1,
+   "isElective": true,
+   "groups": [
+    {
+     "number": "2",
+     "sessions": [
+      {
+       "day": "Mar",
+       "start": "14:30",
+       "end": "16:30",
+       "room": "601A"
+      }
+     ],
+     "teacher": null
+    }
+   ],
+   "periods": [
+    1,
+    2,
+    3
+   ],
+   "electiveCategories": [
+    "Electiva de Contexto I",
+    "Electiva de Contexto II",
+    "Electiva de Contexto III"
+   ]
+  },
+  {
+   "code": "17749",
+   "name": "Realizacion Audiovisual en Ciudad y Territorio",
+   "semester": 1,
+   "isElective": true,
+   "groups": [
+    {
+     "number": "13",
+     "sessions": [
+      {
+       "day": "Vie",
+       "start": "15:30",
+       "end": "17:30",
+       "room": "204D"
+      }
+     ],
+     "teacher": null
+    }
+   ],
+   "periods": [
+    1,
+    2,
+    3
+   ],
+   "electiveCategories": [
+    "Electiva de Contexto I",
+    "Electiva de Contexto II",
+    "Electiva de Contexto III"
+   ]
+  },
+  {
+   "code": "21718",
+   "name": "Fisica Computacional",
+   "semester": 1,
+   "isElective": true,
+   "groups": [
+    {
+     "number": "13",
+     "sessions": [
+      {
+       "day": "Jue",
+       "start": "12:30",
+       "end": "14:30",
+       "room": "106H"
+      }
+     ],
+     "teacher": null
+    },
+    {
+     "number": "14",
+     "sessions": [
+      {
+       "day": "Vie",
+       "start": "12:30",
+       "end": "14:30",
+       "room": "106H"
+      }
+     ],
+     "teacher": null
+    }
+   ],
+   "periods": [
+    1,
+    2,
+    3
+   ],
+   "electiveCategories": [
+    "Electiva de Contexto I",
+    "Electiva de Contexto II",
+    "Electiva de Contexto III"
+   ]
+  },
+  {
+   "code": "300351",
+   "name": "Pensamiento Complejo y Educación",
+   "semester": 1,
+   "isElective": true,
+   "groups": [
+    {
+     "number": "13",
+     "sessions": [
+      {
+       "day": "Vie",
+       "start": "08:30",
+       "end": "10:30",
+       "room": "502H"
+      }
+     ],
+     "teacher": null
+    },
+    {
+     "number": "14",
+     "sessions": [
+      {
+       "day": "Jue",
+       "start": "10:30",
+       "end": "12:30",
+       "room": "315H"
+      }
+     ],
+     "teacher": null
+    },
+    {
+     "number": "15",
+     "sessions": [
+      {
+       "day": "Mié",
+       "start": "08:30",
+       "end": "10:30",
+       "room": "105D"
+      }
+     ],
+     "teacher": null
+    },
+    {
+     "number": "16",
+     "sessions": [
+      {
+       "day": "Vie",
+       "start": "10:30",
+       "end": "12:30",
+       "room": "315H"
+      }
+     ],
+     "teacher": null
+    }
+   ],
+   "periods": [
+    1,
+    2,
+    3
+   ],
+   "electiveCategories": [
+    "Electiva de Contexto I",
+    "Electiva de Contexto II",
+    "Electiva de Contexto III"
+   ]
+  },
+  {
+   "code": "300439",
+   "name": "Manejo del Estrés y Técnicas de Relajación",
+   "semester": 1,
+   "isElective": true,
+   "groups": [
+    {
+     "number": "13",
+     "sessions": [
+      {
+       "day": "Vie",
+       "start": "08:30",
+       "end": "10:30",
+       "room": "P2"
+      }
+     ],
+     "teacher": null
+    }
+   ],
+   "periods": [
+    1,
+    2,
+    3
+   ],
+   "electiveCategories": [
+    "Electiva de Contexto I",
+    "Electiva de Contexto II",
+    "Electiva de Contexto III"
+   ]
+  },
+  {
+   "code": "300642",
+   "name": "Inteligencia Espiritual",
+   "semester": 1,
+   "isElective": true,
+   "groups": [
+    {
+     "number": "18",
+     "sessions": [
+      {
+       "day": "Mar",
+       "start": "06:30",
+       "end": "08:30",
+       "room": "P1"
+      }
+     ],
+     "teacher": null
+    }
+   ],
+   "periods": [
+    1,
+    2,
+    3
+   ],
+   "electiveCategories": [
+    "Electiva de Contexto I",
+    "Electiva de Contexto II",
+    "Electiva de Contexto III"
+   ]
+  },
+  {
+   "code": "303732",
+   "name": "Seminario de Derechos Culturales",
+   "semester": 1,
+   "isElective": true,
+   "groups": [
+    {
+     "number": "13",
+     "sessions": [
+      {
+       "day": "Vie",
+       "start": "12:30",
+       "end": "14:30",
+       "room": "407D"
+      }
+     ],
+     "teacher": null
+    }
+   ],
+   "periods": [
+    1,
+    2,
+    3
+   ],
+   "electiveCategories": [
+    "Electiva de Contexto I",
+    "Electiva de Contexto II",
+    "Electiva de Contexto III"
+   ]
+  },
+  {
+   "code": "305019",
+   "name": "Contexto Educativo",
+   "semester": 1,
+   "isElective": true,
+   "groups": [
+    {
+     "number": "1",
+     "sessions": [
+      {
+       "day": "Vie",
+       "start": "06:30",
+       "end": "08:30",
+       "room": "313H"
+      }
+     ],
+     "teacher": null
+    },
+    {
+     "number": "13",
+     "sessions": [
+      {
+       "day": "Vie",
+       "start": "16:30",
+       "end": "18:30",
+       "room": "408H"
+      }
+     ],
+     "teacher": null
+    }
+   ],
+   "periods": [
+    1,
+    2,
+    3
+   ],
+   "electiveCategories": [
+    "Electiva de Contexto I",
+    "Electiva de Contexto II",
+    "Electiva de Contexto III"
+   ]
+  },
+  {
+   "code": "307001",
+   "name": "Cátedra Paulo Freire",
+   "semester": 1,
+   "isElective": true,
+   "groups": [
+    {
+     "number": "20",
+     "sessions": [
+      {
+       "day": "Mié",
+       "start": "08:30",
+       "end": "10:30",
+       "room": "P2"
+      }
+     ],
+     "teacher": null
+    }
+   ],
+   "periods": [
+    1,
+    2,
+    3
+   ],
+   "electiveCategories": [
+    "Electiva de Contexto I",
+    "Electiva de Contexto II",
+    "Electiva de Contexto III"
+   ]
+  },
+  {
+   "code": "307002",
+   "name": "Proyecto: Educación y Compromiso",
+   "semester": 1,
+   "isElective": true,
+   "groups": [
+    {
+     "number": "13",
+     "sessions": [
+      {
+       "day": "Mar",
+       "start": "12:30",
+       "end": "14:30",
+       "room": "406D"
+      }
+     ],
+     "teacher": null
+    },
+    {
+     "number": "14",
+     "sessions": [
+      {
+       "day": "Vie",
+       "start": "08:30",
+       "end": "10:30",
+       "room": "403D"
+      }
+     ],
+     "teacher": null
+    }
+   ],
+   "periods": [
+    1,
+    2,
+    3
+   ],
+   "electiveCategories": [
+    "Electiva de Contexto I",
+    "Electiva de Contexto II",
+    "Electiva de Contexto III"
+   ]
+  },
+  {
+   "code": "307003",
+   "name": "Semiótica de la Arquitectura",
+   "semester": 1,
+   "isElective": true,
+   "groups": [
+    {
+     "number": "13",
+     "sessions": [
+      {
+       "day": "Lun",
+       "start": "14:30",
+       "end": "16:30",
+       "room": "201E"
+      }
+     ],
+     "teacher": null
+    }
+   ],
+   "periods": [
+    1,
+    2,
+    3
+   ],
+   "electiveCategories": [
+    "Electiva de Contexto I",
+    "Electiva de Contexto II",
+    "Electiva de Contexto III"
+   ]
+  },
+  {
+   "code": "30719",
+   "name": "Cognición y Habilidades del Pensamiento",
+   "semester": 1,
+   "isElective": true,
+   "groups": [
+    {
+     "number": "12",
+     "sessions": [
+      {
+       "day": "Lun",
+       "start": "14:30",
+       "end": "16:30",
+       "room": "209H"
+      }
+     ],
+     "teacher": null
+    },
+    {
+     "number": "13",
+     "sessions": [
+      {
+       "day": "Jue",
+       "start": "16:30",
+       "end": "18:30",
+       "room": "403H"
+      }
+     ],
+     "teacher": null
+    }
+   ],
+   "periods": [
+    1,
+    2,
+    3
+   ],
+   "electiveCategories": [
+    "Electiva de Contexto I",
+    "Electiva de Contexto II",
+    "Electiva de Contexto III"
+   ]
+  },
+  {
+   "code": "30720",
+   "name": "Gestion del Conocimiento",
+   "semester": 1,
+   "isElective": true,
+   "groups": [
+    {
+     "number": "11",
+     "sessions": [
+      {
+       "day": "Jue",
+       "start": "16:30",
+       "end": "18:30",
+       "room": "606D"
+      }
+     ],
+     "teacher": null
+    },
+    {
+     "number": "13",
+     "sessions": [
+      {
+       "day": "Mié",
+       "start": "10:30",
+       "end": "12:30",
+       "room": "318H"
+      }
+     ],
+     "teacher": null
+    },
+    {
+     "number": "14",
+     "sessions": [
+      {
+       "day": "Vie",
+       "start": "14:30",
+       "end": "16:30",
+       "room": "405E"
+      }
+     ],
+     "teacher": null
+    }
+   ],
+   "periods": [
+    1,
+    2,
+    3
+   ],
+   "electiveCategories": [
+    "Electiva de Contexto I",
+    "Electiva de Contexto II",
+    "Electiva de Contexto III"
+   ]
+  },
+  {
+   "code": "30818",
+   "name": "Educacion Ambiental",
+   "semester": 1,
+   "isElective": true,
+   "groups": [
+    {
+     "number": "13",
+     "sessions": [
+      {
+       "day": "Lun",
+       "start": "06:30",
+       "end": "08:30",
+       "room": "407D"
+      }
+     ],
+     "teacher": null
+    }
+   ],
+   "periods": [
+    1,
+    2,
+    3
+   ],
+   "electiveCategories": [
+    "Electiva de Contexto I",
+    "Electiva de Contexto II",
+    "Electiva de Contexto III"
+   ]
+  },
+  {
+   "code": "30933",
+   "name": "Cultura Caribe",
+   "semester": 1,
+   "isElective": true,
+   "groups": [
+    {
+     "number": "13",
+     "sessions": [
+      {
+       "day": "Vie",
+       "start": "14:30",
+       "end": "16:30",
+       "room": "101F"
+      }
+     ],
+     "teacher": null
+    },
+    {
+     "number": "14",
+     "sessions": [
+      {
+       "day": "Vie",
+       "start": "16:30",
+       "end": "18:30",
+       "room": "107D"
+      }
+     ],
+     "teacher": null
+    }
+   ],
+   "periods": [
+    1,
+    2,
+    3
+   ],
+   "electiveCategories": [
+    "Electiva de Contexto I",
+    "Electiva de Contexto II",
+    "Electiva de Contexto III"
+   ]
+  },
+  {
+   "code": "309331",
+   "name": "Economia, Educacion y Sociedad",
+   "semester": 1,
+   "isElective": true,
+   "groups": [
+    {
+     "number": "13",
+     "sessions": [
+      {
+       "day": "Mar",
+       "start": "12:30",
+       "end": "14:30",
+       "room": "401G"
+      }
+     ],
+     "teacher": null
+    }
+   ],
+   "periods": [
+    1,
+    2,
+    3
+   ],
+   "electiveCategories": [
+    "Electiva de Contexto I",
+    "Electiva de Contexto II",
+    "Electiva de Contexto III"
+   ]
+  },
+  {
+   "code": "309333",
+   "name": "Sistemas Comunicativos de Inclusion",
+   "semester": 1,
+   "isElective": true,
+   "groups": [
+    {
+     "number": "3",
+     "sessions": [
+      {
+       "day": "Lun",
+       "start": "12:30",
+       "end": "14:30",
+       "room": "105F"
+      }
+     ],
+     "teacher": null
+    }
+   ],
+   "periods": [
+    1,
+    2,
+    3
+   ],
+   "electiveCategories": [
+    "Electiva de Contexto I",
+    "Electiva de Contexto II",
+    "Electiva de Contexto III"
+   ]
+  },
+  {
+   "code": "40735",
+   "name": "Alergias Alimentarias",
+   "semester": 1,
+   "isElective": true,
+   "groups": [
+    {
+     "number": "2",
+     "sessions": [
+      {
+       "day": "Mié",
+       "start": "16:30",
+       "end": "18:30",
+       "room": "312H"
+      }
+     ],
+     "teacher": null
+    }
+   ],
+   "periods": [
+    1,
+    2,
+    3
+   ],
+   "electiveCategories": [
+    "Electiva de Contexto I",
+    "Electiva de Contexto II",
+    "Electiva de Contexto III"
+   ]
+  },
+  {
+   "code": "40743",
+   "name": "Comunicación en Salud",
+   "semester": 1,
+   "isElective": true,
+   "groups": [
+    {
+     "number": "1",
+     "sessions": [
+      {
+       "day": "Mar",
+       "start": "12:30",
+       "end": "14:30",
+       "room": "504D"
+      }
+     ],
+     "teacher": null
+    }
+   ],
+   "periods": [
+    1,
+    2,
+    3
+   ],
+   "electiveCategories": [
+    "Electiva de Contexto I",
+    "Electiva de Contexto II",
+    "Electiva de Contexto III"
+   ]
+  },
+  {
+   "code": "40751",
+   "name": "Promoción de la Lactancia Materna",
+   "semester": 1,
+   "isElective": true,
+   "groups": [
+    {
+     "number": "11",
+     "sessions": [
+      {
+       "day": "Mar",
+       "start": "16:30",
+       "end": "18:30",
+       "room": "501A"
+      }
+     ],
+     "teacher": null
+    }
+   ],
+   "periods": [
+    1,
+    2,
+    3
+   ],
+   "electiveCategories": [
+    "Electiva de Contexto I",
+    "Electiva de Contexto II",
+    "Electiva de Contexto III"
+   ]
+  },
+  {
+   "code": "40761",
+   "name": "Etiqueta y Protocolo",
+   "semester": 1,
+   "isElective": true,
+   "groups": [
+    {
+     "number": "13",
+     "sessions": [
+      {
+       "day": "Mié",
+       "start": "07:30",
+       "end": "09:30",
+       "room": "504H"
+      }
+     ],
+     "teacher": null
+    }
+   ],
+   "periods": [
+    1,
+    2,
+    3
+   ],
+   "electiveCategories": [
+    "Electiva de Contexto I",
+    "Electiva de Contexto II",
+    "Electiva de Contexto III"
+   ]
+  },
+  {
+   "code": "40777",
+   "name": "Operacion de Alimentos y Bebidas en el Sector Hotelero",
+   "semester": 1,
+   "isElective": true,
+   "groups": [
+    {
+     "number": "13",
+     "sessions": [
+      {
+       "day": "Mié",
+       "start": "06:30",
+       "end": "08:30",
+       "room": "405D"
+      }
+     ],
+     "teacher": null
+    },
+    {
+     "number": "14",
+     "sessions": [
+      {
+       "day": "Jue",
+       "start": "06:30",
+       "end": "08:30",
+       "room": "404D"
+      }
+     ],
+     "teacher": null
+    }
+   ],
+   "periods": [
+    1,
+    2,
+    3
+   ],
+   "electiveCategories": [
+    "Electiva de Contexto I",
+    "Electiva de Contexto II",
+    "Electiva de Contexto III"
+   ]
+  },
+  {
+   "code": "40786",
+   "name": "Hábitos y Estilos de Vida Saludable",
+   "semester": 1,
+   "isElective": true,
+   "groups": [
+    {
+     "number": "13",
+     "sessions": [
+      {
+       "day": "Mié",
+       "start": "16:30",
+       "end": "18:30",
+       "room": "304A"
+      }
+     ],
+     "teacher": null
+    }
+   ],
+   "periods": [
+    1,
+    2,
+    3
+   ],
+   "electiveCategories": [
+    "Electiva de Contexto I",
+    "Electiva de Contexto II",
+    "Electiva de Contexto III"
+   ]
+  },
+  {
+   "code": "40790",
+   "name": "Atención Primaria en Salud",
+   "semester": 1,
+   "isElective": true,
+   "groups": [
+    {
+     "number": "13",
+     "sessions": [
+      {
+       "day": "Mié",
+       "start": "06:30",
+       "end": "08:30",
+       "room": "606D"
+      }
+     ],
+     "teacher": null
+    },
+    {
+     "number": "14",
+     "sessions": [
+      {
+       "day": "Mar",
+       "start": "06:30",
+       "end": "08:30",
+       "room": "602D"
+      }
+     ],
+     "teacher": null
+    }
+   ],
+   "periods": [
+    1,
+    2,
+    3
+   ],
+   "electiveCategories": [
+    "Electiva de Contexto I",
+    "Electiva de Contexto II",
+    "Electiva de Contexto III"
+   ]
+  },
+  {
+   "code": "45721",
+   "name": "Quimica Clinica",
+   "semester": 1,
+   "isElective": true,
+   "groups": [
+    {
+     "number": "1",
+     "sessions": [
+      {
+       "day": "Lun",
+       "start": "09:30",
+       "end": "12:30",
+       "room": "407A"
+      }
+     ],
+     "teacher": null
+    }
+   ],
+   "periods": [
+    1,
+    2,
+    3
+   ],
+   "electiveCategories": [
+    "Electiva de Contexto I",
+    "Electiva de Contexto II",
+    "Electiva de Contexto III"
+   ]
+  },
+  {
+   "code": "50720",
+   "name": "Responsabilidad Social Empresarial",
+   "semester": 1,
+   "isElective": true,
+   "groups": [
+    {
+     "number": "13",
+     "sessions": [
+      {
+       "day": "Mar",
+       "start": "08:30",
+       "end": "10:30",
+       "room": "104H"
+      }
+     ],
+     "teacher": null
+    }
+   ],
+   "periods": [
+    1,
+    2,
+    3
+   ],
+   "electiveCategories": [
+    "Electiva de Contexto I",
+    "Electiva de Contexto II",
+    "Electiva de Contexto III"
+   ]
+  },
+  {
+   "code": "50737",
+   "name": "Competitividad Organizacional",
+   "semester": 1,
+   "isElective": true,
+   "groups": [
+    {
+     "number": "13",
+     "sessions": [
+      {
+       "day": "Jue",
+       "start": "15:30",
+       "end": "17:30",
+       "room": "P2"
+      }
+     ],
+     "teacher": null
+    }
+   ],
+   "periods": [
+    1,
+    2,
+    3
+   ],
+   "electiveCategories": [
+    "Electiva de Contexto I",
+    "Electiva de Contexto II",
+    "Electiva de Contexto III"
+   ]
+  },
+  {
+   "code": "50757",
+   "name": "Introducción a la Dirección de Proyectos",
+   "semester": 1,
+   "isElective": true,
+   "groups": [
+    {
+     "number": "15",
+     "sessions": [
+      {
+       "day": "Mié",
+       "start": "12:30",
+       "end": "14:30",
+       "room": "404D"
+      }
+     ],
+     "teacher": null
+    },
+    {
+     "number": "VIRTUAL 31",
+     "sessions": [],
+     "teacher": null
+    },
+    {
+     "number": "VIRTUAL 32",
+     "sessions": [],
+     "teacher": null
+    }
+   ],
+   "periods": [
+    1,
+    2,
+    3
+   ],
+   "electiveCategories": [
+    "Electiva de Contexto I",
+    "Electiva de Contexto II",
+    "Electiva de Contexto III"
+   ]
+  },
+  {
+   "code": "50762",
+   "name": "Contabilidad y Finanzas Básicas",
+   "semester": 1,
+   "isElective": true,
+   "groups": [
+    {
+     "number": "13",
+     "sessions": [
+      {
+       "day": "Jue",
+       "start": "10:30",
+       "end": "12:30",
+       "room": "406D"
+      }
+     ],
+     "teacher": null
+    }
+   ],
+   "periods": [
+    1,
+    2,
+    3
+   ],
+   "electiveCategories": [
+    "Electiva de Contexto I",
+    "Electiva de Contexto II",
+    "Electiva de Contexto III"
+   ]
+  },
+  {
+   "code": "50795",
+   "name": "Finanzas Básicas",
+   "semester": 1,
+   "isElective": true,
+   "groups": [
+    {
+     "number": "13",
+     "sessions": [
+      {
+       "day": "Lun",
+       "start": "16:30",
+       "end": "18:30",
+       "room": "403D"
+      }
+     ],
+     "teacher": null
+    },
+    {
+     "number": "VIRTUAL 31",
+     "sessions": [],
+     "teacher": null
+    }
+   ],
+   "periods": [
+    1,
+    2,
+    3
+   ],
+   "electiveCategories": [
+    "Electiva de Contexto I",
+    "Electiva de Contexto II",
+    "Electiva de Contexto III"
+   ]
+  },
+  {
+   "code": "50817",
+   "name": "Emprendimiento Empresarial",
+   "semester": 1,
+   "isElective": true,
+   "groups": [
+    {
+     "number": "VIRTUAL 31",
+     "sessions": [],
+     "teacher": null
+    },
+    {
+     "number": "VIRTUAL 32",
+     "sessions": [],
+     "teacher": null
+    },
+    {
+     "number": "VIRTUAL 33",
+     "sessions": [],
+     "teacher": null
+    }
+   ],
+   "periods": [
+    1,
+    2,
+    3
+   ],
+   "electiveCategories": [
+    "Electiva de Contexto I",
+    "Electiva de Contexto II",
+    "Electiva de Contexto III"
+   ]
+  },
+  {
+   "code": "50825",
+   "name": "Emprendimiento e Innovacion",
+   "semester": 1,
+   "isElective": true,
+   "groups": [
+    {
+     "number": "16",
+     "sessions": [
+      {
+       "day": "Mié",
+       "start": "08:30",
+       "end": "10:30",
+       "room": "302B"
+      }
+     ],
+     "teacher": null
+    }
+   ],
+   "periods": [
+    1,
+    2,
+    3
+   ],
+   "electiveCategories": [
+    "Electiva de Contexto I",
+    "Electiva de Contexto II",
+    "Electiva de Contexto III"
+   ]
+  },
+  {
+   "code": "51700",
+   "name": "Contabilidad para Todos",
+   "semester": 1,
+   "isElective": true,
+   "groups": [
+    {
+     "number": "13",
+     "sessions": [
+      {
+       "day": "Mié",
+       "start": "08:30",
+       "end": "10:30",
+       "room": "504D"
+      }
+     ],
+     "teacher": null
+    }
+   ],
+   "periods": [
+    1,
+    2,
+    3
+   ],
+   "electiveCategories": [
+    "Electiva de Contexto I",
+    "Electiva de Contexto II",
+    "Electiva de Contexto III"
+   ]
+  },
+  {
+   "code": "51737",
+   "name": "Liderazgo Transformacional",
+   "semester": 1,
+   "isElective": true,
+   "groups": [
+    {
+     "number": "13",
+     "sessions": [
+      {
+       "day": "Mar",
+       "start": "16:30",
+       "end": "18:30",
+       "room": "306D"
+      },
+      {
+       "day": "Mar",
+       "start": "17:30",
+       "end": "18:30",
+       "room": "306D"
+      }
+     ],
+     "teacher": null
+    },
+    {
+     "number": "VIRTUAL 31",
+     "sessions": [],
+     "teacher": null
+    },
+    {
+     "number": "VIRTUAL 32",
+     "sessions": [],
+     "teacher": null
+    }
+   ],
+   "periods": [
+    1,
+    2,
+    3
+   ],
+   "electiveCategories": [
+    "Electiva de Contexto I",
+    "Electiva de Contexto II",
+    "Electiva de Contexto III"
+   ]
+  },
+  {
+   "code": "51743",
+   "name": "Gestion Publica y Finanzas Territoriales",
+   "semester": 1,
+   "isElective": true,
+   "groups": [
+    {
+     "number": "1",
+     "sessions": [
+      {
+       "day": "Vie",
+       "start": "06:30",
+       "end": "08:30",
+       "room": "201H"
+      }
+     ],
+     "teacher": null
+    }
+   ],
+   "periods": [
+    1,
+    2,
+    3
+   ],
+   "electiveCategories": [
+    "Electiva de Contexto I",
+    "Electiva de Contexto II",
+    "Electiva de Contexto III"
+   ]
+  },
+  {
+   "code": "52150",
+   "name": "Historia de las Doctrinas Económicas",
+   "semester": 1,
+   "isElective": false,
+   "groups": [
+    {
+     "number": "1",
+     "sessions": [
+      {
+       "day": "Mar",
+       "start": "08:30",
+       "end": "10:30",
+       "room": "201H"
+      }
+     ],
+     "teacher": null
+    },
+    {
+     "number": "2",
+     "sessions": [
+      {
+       "day": "Mié",
+       "start": "06:30",
+       "end": "08:30",
+       "room": "403D"
+      }
+     ],
+     "teacher": null
+    },
+    {
+     "number": "3",
+     "sessions": [
+      {
+       "day": "Jue",
+       "start": "08:30",
+       "end": "10:30",
+       "room": "313H"
+      }
+     ],
+     "teacher": null
+    },
+    {
+     "number": "4",
+     "sessions": [
+      {
+       "day": "Mar",
+       "start": "06:30",
+       "end": "08:30",
+       "room": "203H"
+      }
+     ],
+     "teacher": null
+    },
+    {
+     "number": "5",
+     "sessions": [
+      {
+       "day": "Lun",
+       "start": "08:30",
+       "end": "10:30",
+       "room": "103H"
+      }
+     ],
+     "teacher": null
+    },
+    {
+     "number": "6",
+     "sessions": [
+      {
+       "day": "Lun",
+       "start": "10:30",
+       "end": "12:30",
+       "room": "312H"
+      }
+     ],
+     "teacher": null
+    }
+   ],
+   "periods": [
+    1
+   ],
+   "credits": 2,
+   "prerequisites": []
+  },
+  {
+   "code": "52746",
+   "name": "Políticas Públicas",
+   "semester": 1,
+   "isElective": true,
+   "groups": [
+    {
+     "number": "11",
+     "sessions": [
+      {
+       "day": "Jue",
+       "start": "16:30",
+       "end": "18:30",
+       "room": "106D"
+      }
+     ],
+     "teacher": null
+    },
+    {
+     "number": "13",
+     "sessions": [
+      {
+       "day": "Lun",
+       "start": "16:30",
+       "end": "18:30",
+       "room": "204D"
+      }
+     ],
+     "teacher": null
+    }
+   ],
+   "periods": [
+    1,
+    2,
+    3
+   ],
+   "electiveCategories": [
+    "Electiva de Contexto I",
+    "Electiva de Contexto II",
+    "Electiva de Contexto III"
+   ]
+  },
+  {
+   "code": "52776",
+   "name": "Entorno Economico",
+   "semester": 1,
+   "isElective": true,
+   "groups": [
+    {
+     "number": "2",
+     "sessions": [
+      {
+       "day": "Mié",
+       "start": "10:30",
+       "end": "12:30",
+       "room": "603D"
+      }
+     ],
+     "teacher": null
+    }
+   ],
+   "periods": [
+    1,
+    2,
+    3
+   ],
+   "electiveCategories": [
+    "Electiva de Contexto I",
+    "Electiva de Contexto II",
+    "Electiva de Contexto III"
+   ]
+  },
+  {
+   "code": "52779",
+   "name": "China: Politica y Economia",
+   "semester": 1,
+   "isElective": true,
+   "groups": [
+    {
+     "number": "2",
+     "sessions": [
+      {
+       "day": "Mié",
+       "start": "16:30",
+       "end": "18:30",
+       "room": "305D"
+      }
+     ],
+     "teacher": null
+    }
+   ],
+   "periods": [
+    1,
+    2,
+    3
+   ],
+   "electiveCategories": [
+    "Electiva de Contexto I",
+    "Electiva de Contexto II",
+    "Electiva de Contexto III"
+   ]
+  },
+  {
+   "code": "53712",
+   "name": "Turismo, Mar y Territorio",
+   "semester": 1,
+   "isElective": true,
+   "groups": [
+    {
+     "number": "14",
+     "sessions": [
+      {
+       "day": "Mié",
+       "start": "14:30",
+       "end": "16:30",
+       "room": "P2"
+      }
+     ],
+     "teacher": null
+    }
+   ],
+   "periods": [
+    1,
+    2,
+    3
+   ],
+   "electiveCategories": [
+    "Electiva de Contexto I",
+    "Electiva de Contexto II",
+    "Electiva de Contexto III"
+   ]
+  },
+  {
+   "code": "60743",
+   "name": "La Moral de Descartes",
+   "semester": 1,
+   "isElective": true,
+   "groups": [
+    {
+     "number": "13",
+     "sessions": [
+      {
+       "day": "Vie",
+       "start": "10:30",
+       "end": "12:30",
+       "room": "208E"
+      }
+     ],
+     "teacher": null
+    }
+   ],
+   "periods": [
+    1,
+    2,
+    3
+   ],
+   "electiveCategories": [
+    "Electiva de Contexto I",
+    "Electiva de Contexto II",
+    "Electiva de Contexto III"
+   ]
+  },
+  {
+   "code": "60795",
+   "name": "Filosofia de la Inteligencia Artificial",
+   "semester": 1,
+   "isElective": true,
+   "groups": [
+    {
+     "number": "1",
+     "sessions": [
+      {
+       "day": "Vie",
+       "start": "06:30",
+       "end": "08:30",
+       "room": "319H"
+      }
+     ],
+     "teacher": null
+    }
+   ],
+   "periods": [
+    1,
+    2,
+    3
+   ],
+   "electiveCategories": [
+    "Electiva de Contexto I",
+    "Electiva de Contexto II",
+    "Electiva de Contexto III"
+   ]
+  },
+  {
+   "code": "60799",
+   "name": "Filosofia de la Tecnologia y la Innovacion Social",
+   "semester": 1,
+   "isElective": true,
+   "groups": [
+    {
+     "number": "2",
+     "sessions": [
+      {
+       "day": "Mié",
+       "start": "16:30",
+       "end": "18:30",
+       "room": "304D"
+      }
+     ],
+     "teacher": null
+    }
+   ],
+   "periods": [
+    1,
+    2,
+    3
+   ],
+   "electiveCategories": [
+    "Electiva de Contexto I",
+    "Electiva de Contexto II",
+    "Electiva de Contexto III"
+   ]
+  },
+  {
+   "code": "60829",
+   "name": "Filosofia de la Mente",
+   "semester": 1,
+   "isElective": true,
+   "groups": [
+    {
+     "number": "13",
+     "sessions": [
+      {
+       "day": "Vie",
+       "start": "10:30",
+       "end": "12:30",
+       "room": "207E"
+      }
+     ],
+     "teacher": null
+    }
+   ],
+   "periods": [
+    1,
+    2,
+    3
+   ],
+   "electiveCategories": [
+    "Electiva de Contexto I",
+    "Electiva de Contexto II",
+    "Electiva de Contexto III"
+   ]
+  },
+  {
+   "code": "60835",
+   "name": "Pensamiento Computacional",
+   "semester": 1,
+   "isElective": true,
+   "groups": [
+    {
+     "number": "13",
+     "sessions": [
+      {
+       "day": "Lun",
+       "start": "10:30",
+       "end": "12:30",
+       "room": "215H"
+      }
+     ],
+     "teacher": null
+    },
+    {
+     "number": "14",
+     "sessions": [
+      {
+       "day": "Vie",
+       "start": "10:30",
+       "end": "12:30",
+       "room": "309H"
+      }
+     ],
+     "teacher": null
+    }
+   ],
+   "periods": [
+    1,
+    2,
+    3
+   ],
+   "electiveCategories": [
+    "Electiva de Contexto I",
+    "Electiva de Contexto II",
+    "Electiva de Contexto III"
+   ]
+  },
+  {
+   "code": "61563",
+   "name": "Aproximacion al Discurso Cinematografico",
+   "semester": 1,
+   "isElective": true,
+   "groups": [
+    {
+     "number": "13",
+     "sessions": [
+      {
+       "day": "Jue",
+       "start": "12:30",
+       "end": "14:30",
+       "room": "403D"
+      }
+     ],
+     "teacher": null
+    }
+   ],
+   "periods": [
+    1,
+    2,
+    3
+   ],
+   "electiveCategories": [
+    "Electiva de Contexto I",
+    "Electiva de Contexto II",
+    "Electiva de Contexto III"
+   ]
+  },
+  {
+   "code": "61591",
+   "name": "Interacciones Comunicativas y Practicas Socioculturales",
+   "semester": 1,
+   "isElective": true,
+   "groups": [
+    {
+     "number": "3",
+     "sessions": [
+      {
+       "day": "Lun",
+       "start": "06:30",
+       "end": "08:30",
+       "room": "106D"
+      }
+     ],
+     "teacher": null
+    },
+    {
+     "number": "13",
+     "sessions": [
+      {
+       "day": "Mié",
+       "start": "08:30",
+       "end": "10:30",
+       "room": "107D"
+      }
+     ],
+     "teacher": null
+    }
+   ],
+   "periods": [
+    1,
+    2,
+    3
+   ],
+   "electiveCategories": [
+    "Electiva de Contexto I",
+    "Electiva de Contexto II",
+    "Electiva de Contexto III"
+   ]
+  },
+  {
+   "code": "617664",
+   "name": "Etimologia e Historia del Castellano",
+   "semester": 1,
+   "isElective": true,
+   "groups": [
+    {
+     "number": "13",
+     "sessions": [
+      {
+       "day": "Mar",
+       "start": "16:30",
+       "end": "18:30",
+       "room": "312H"
+      }
+     ],
+     "teacher": null
+    }
+   ],
+   "periods": [
+    1,
+    2,
+    3
+   ],
+   "electiveCategories": [
+    "Electiva de Contexto I",
+    "Electiva de Contexto II",
+    "Electiva de Contexto III"
+   ]
+  },
+  {
+   "code": "617883",
+   "name": "Culture Francaise a Travers Le Cinema, la Litterature Et D´autres Expressions Artistiques",
+   "semester": 1,
+   "isElective": true,
+   "groups": [
+    {
+     "number": "13",
+     "sessions": [
+      {
+       "day": "Mar",
+       "start": "08:30",
+       "end": "10:30",
+       "room": "506H"
+      }
+     ],
+     "teacher": null
+    }
+   ],
+   "periods": [
+    1,
+    2,
+    3
+   ],
+   "electiveCategories": [
+    "Electiva de Contexto I",
+    "Electiva de Contexto II",
+    "Electiva de Contexto III"
+   ]
+  },
+  {
+   "code": "62603",
+   "name": "Catedra Julio Enrique Blanco",
+   "semester": 1,
+   "isElective": true,
+   "groups": [
+    {
+     "number": "1",
+     "sessions": [],
+     "teacher": null
+    },
+    {
+     "number": "2",
+     "sessions": [],
+     "teacher": null
+    },
+    {
+     "number": "3",
+     "sessions": [],
+     "teacher": null
+    },
+    {
+     "number": "4",
+     "sessions": [],
+     "teacher": null
+    },
+    {
+     "number": "5",
+     "sessions": [],
+     "teacher": null
+    },
+    {
+     "number": "6",
+     "sessions": [],
+     "teacher": null
+    },
+    {
+     "number": "8",
+     "sessions": [],
+     "teacher": null
+    },
+    {
+     "number": "9",
+     "sessions": [],
+     "teacher": null
+    },
+    {
+     "number": "10",
+     "sessions": [],
+     "teacher": null
+    },
+    {
+     "number": "11",
+     "sessions": [],
+     "teacher": null
+    },
+    {
+     "number": "12",
+     "sessions": [],
+     "teacher": null
+    },
+    {
+     "number": "13",
+     "sessions": [],
+     "teacher": null
+    },
+    {
+     "number": "14",
+     "sessions": [],
+     "teacher": null
+    },
+    {
+     "number": "15",
+     "sessions": [],
+     "teacher": null
+    },
+    {
+     "number": "16",
+     "sessions": [],
+     "teacher": null
+    },
+    {
+     "number": "17",
+     "sessions": [],
+     "teacher": null
+    },
+    {
+     "number": "18",
+     "sessions": [],
+     "teacher": null
+    },
+    {
+     "number": "19",
+     "sessions": [],
+     "teacher": null
+    },
+    {
+     "number": "20",
+     "sessions": [],
+     "teacher": null
+    },
+    {
+     "number": "21",
+     "sessions": [],
+     "teacher": null
+    },
+    {
+     "number": "22",
+     "sessions": [],
+     "teacher": null
+    },
+    {
+     "number": "23",
+     "sessions": [],
+     "teacher": null
+    },
+    {
+     "number": "24",
+     "sessions": [],
+     "teacher": null
+    },
+    {
+     "number": "25",
+     "sessions": [],
+     "teacher": null
+    },
+    {
+     "number": "26",
+     "sessions": [],
+     "teacher": null
+    },
+    {
+     "number": "27",
+     "sessions": [],
+     "teacher": null
+    },
+    {
+     "number": "28",
+     "sessions": [],
+     "teacher": null
+    },
+    {
+     "number": "29",
+     "sessions": [],
+     "teacher": null
+    },
+    {
+     "number": "30",
+     "sessions": [],
+     "teacher": null
+    },
+    {
+     "number": "31",
+     "sessions": [],
+     "teacher": null
+    },
+    {
+     "number": "32",
+     "sessions": [],
+     "teacher": null
+    },
+    {
+     "number": "34",
+     "sessions": [],
+     "teacher": null
+    },
+    {
+     "number": "35",
+     "sessions": [],
+     "teacher": null
+    },
+    {
+     "number": "36",
+     "sessions": [],
+     "teacher": null
+    },
+    {
+     "number": "37",
+     "sessions": [],
+     "teacher": null
+    },
+    {
+     "number": "38",
+     "sessions": [],
+     "teacher": null
+    },
+    {
+     "number": "39",
+     "sessions": [],
+     "teacher": null
+    },
+    {
+     "number": "40",
+     "sessions": [],
+     "teacher": null
+    },
+    {
+     "number": "41",
+     "sessions": [],
+     "teacher": null
+    },
+    {
+     "number": "42",
+     "sessions": [],
+     "teacher": null
+    },
+    {
+     "number": "43",
+     "sessions": [],
+     "teacher": null
+    },
+    {
+     "number": "44",
+     "sessions": [],
+     "teacher": null
+    },
+    {
+     "number": "45",
+     "sessions": [],
+     "teacher": null
+    },
+    {
+     "number": "46",
+     "sessions": [],
+     "teacher": null
+    },
+    {
+     "number": "47",
+     "sessions": [],
+     "teacher": null
+    },
+    {
+     "number": "48",
+     "sessions": [],
+     "teacher": null
+    },
+    {
+     "number": "49",
+     "sessions": [],
+     "teacher": null
+    },
+    {
+     "number": "50",
+     "sessions": [],
+     "teacher": null
+    },
+    {
+     "number": "51",
+     "sessions": [],
+     "teacher": null
+    },
+    {
+     "number": "52",
+     "sessions": [],
+     "teacher": null
+    },
+    {
+     "number": "54",
+     "sessions": [],
+     "teacher": null
+    },
+    {
+     "number": "55",
+     "sessions": [],
+     "teacher": null
+    },
+    {
+     "number": "57",
+     "sessions": [],
+     "teacher": null
+    },
+    {
+     "number": "60",
+     "sessions": [],
+     "teacher": null
+    },
+    {
+     "number": "61",
+     "sessions": [],
+     "teacher": null
+    },
+    {
+     "number": "62",
+     "sessions": [],
+     "teacher": null
+    },
+    {
+     "number": "63",
+     "sessions": [],
+     "teacher": null
+    },
+    {
+     "number": "65",
+     "sessions": [],
+     "teacher": null
+    },
+    {
+     "number": "66",
+     "sessions": [],
+     "teacher": null
+    },
+    {
+     "number": "67",
+     "sessions": [],
+     "teacher": null
+    },
+    {
+     "number": "74",
+     "sessions": [],
+     "teacher": null
+    },
+    {
+     "number": "75",
+     "sessions": [],
+     "teacher": null
+    },
+    {
+     "number": "76",
+     "sessions": [],
+     "teacher": null
+    },
+    {
+     "number": "77",
+     "sessions": [],
+     "teacher": null
+    },
+    {
+     "number": "79",
+     "sessions": [],
+     "teacher": null
+    },
+    {
+     "number": "80",
+     "sessions": [],
+     "teacher": null
+    },
+    {
+     "number": "81",
+     "sessions": [],
+     "teacher": null
+    },
+    {
+     "number": "82",
+     "sessions": [],
+     "teacher": null
+    },
+    {
+     "number": "83",
+     "sessions": [],
+     "teacher": null
+    },
+    {
+     "number": "84",
+     "sessions": [],
+     "teacher": null
+    },
+    {
+     "number": "85",
+     "sessions": [],
+     "teacher": null
+    },
+    {
+     "number": "87",
+     "sessions": [],
+     "teacher": null
+    },
+    {
+     "number": "88",
+     "sessions": [],
+     "teacher": null
+    },
+    {
+     "number": "89",
+     "sessions": [],
+     "teacher": null
+    },
+    {
+     "number": "90",
+     "sessions": [],
+     "teacher": null
+    },
+    {
+     "number": "91",
+     "sessions": [],
+     "teacher": null
+    },
+    {
+     "number": "93",
+     "sessions": [],
+     "teacher": null
+    },
+    {
+     "number": "97",
+     "sessions": [],
+     "teacher": null
+    },
+    {
+     "number": "98",
+     "sessions": [],
+     "teacher": null
+    },
+    {
+     "number": "99",
+     "sessions": [],
+     "teacher": null
+    },
+    {
+     "number": "100",
+     "sessions": [],
+     "teacher": null
+    },
+    {
+     "number": "101",
+     "sessions": [],
+     "teacher": null
+    },
+    {
+     "number": "102",
+     "sessions": [],
+     "teacher": null
+    },
+    {
+     "number": "103",
+     "sessions": [],
+     "teacher": null
+    }
+   ],
+   "periods": [
+    1,
+    2,
+    3
+   ],
+   "electiveCategories": [
+    "Electiva de Contexto I",
+    "Electiva de Contexto II",
+    "Electiva de Contexto III"
+   ]
+  },
+  {
+   "code": "62800",
+   "name": "Bioetica de los Saberes",
+   "semester": 1,
+   "isElective": true,
+   "groups": [
+    {
+     "number": "2",
+     "sessions": [
+      {
+       "day": "Mié",
+       "start": "10:30",
+       "end": "12:30",
+       "room": "104H"
+      }
+     ],
+     "teacher": null
+    }
+   ],
+   "periods": [
+    1,
+    2,
+    3
+   ],
+   "electiveCategories": [
+    "Electiva de Contexto I",
+    "Electiva de Contexto II",
+    "Electiva de Contexto III"
+   ]
+  },
+  {
+   "code": "63130",
+   "name": "Metodología I",
+   "semester": 1,
+   "isElective": false,
+   "groups": [
+    {
+     "number": "1",
+     "sessions": [
+      {
+       "day": "Lun",
+       "start": "06:30",
+       "end": "08:30",
+       "room": "201H"
+      }
+     ],
+     "teacher": null
+    },
+    {
+     "number": "2",
+     "sessions": [
+      {
+       "day": "Lun",
+       "start": "08:30",
+       "end": "10:30",
+       "room": "201H"
+      }
+     ],
+     "teacher": null
+    },
+    {
+     "number": "3",
+     "sessions": [
+      {
+       "day": "Mar",
+       "start": "06:30",
+       "end": "08:30",
+       "room": "307D"
+      }
+     ],
+     "teacher": null
+    },
+    {
+     "number": "4",
+     "sessions": [
+      {
+       "day": "Mar",
+       "start": "08:30",
+       "end": "10:30",
+       "room": "205D"
+      }
+     ],
+     "teacher": null
+    },
+    {
+     "number": "5",
+     "sessions": [
+      {
+       "day": "Vie",
+       "start": "12:30",
+       "end": "14:30",
+       "room": "304H"
+      }
+     ],
+     "teacher": null
+    },
+    {
+     "number": "6",
+     "sessions": [
+      {
+       "day": "Mar",
+       "start": "16:30",
+       "end": "18:30",
+       "room": "109H"
+      }
+     ],
+     "teacher": null
+    }
+   ],
+   "periods": [
+    1
+   ],
+   "credits": 2,
+   "prerequisites": []
+  },
+  {
+   "code": "63131",
+   "name": "Sociología",
+   "semester": 1,
+   "isElective": false,
+   "groups": [
+    {
+     "number": "1",
+     "sessions": [
+      {
+       "day": "Jue",
+       "start": "06:30",
+       "end": "08:30",
+       "room": "408H"
+      }
+     ],
+     "teacher": null
+    },
+    {
+     "number": "2",
+     "sessions": [
+      {
+       "day": "Mar",
+       "start": "06:30",
+       "end": "08:30",
+       "room": "210H"
+      }
+     ],
+     "teacher": null
+    },
+    {
+     "number": "3",
+     "sessions": [
+      {
+       "day": "Lun",
+       "start": "06:30",
+       "end": "08:30",
+       "room": "202H"
+      }
+     ],
+     "teacher": null
+    },
+    {
+     "number": "4",
+     "sessions": [
+      {
+       "day": "Mar",
+       "start": "12:30",
+       "end": "14:30",
+       "room": "304D"
+      }
+     ],
+     "teacher": null
+    },
+    {
+     "number": "5",
+     "sessions": [
+      {
+       "day": "Mar",
+       "start": "06:30",
+       "end": "08:30",
+       "room": "303H"
+      }
+     ],
+     "teacher": null
+    },
+    {
+     "number": "6",
+     "sessions": [
+      {
+       "day": "Mié",
+       "start": "10:30",
+       "end": "12:30",
+       "room": "605D"
+      }
+     ],
+     "teacher": null
+    }
+   ],
+   "periods": [
+    1
+   ],
+   "credits": 2,
+   "prerequisites": []
+  },
+  {
+   "code": "63726",
+   "name": "Antropologia para Todos",
+   "semester": 1,
+   "isElective": true,
+   "groups": [
+    {
+     "number": "1",
+     "sessions": [
+      {
+       "day": "Vie",
+       "start": "06:30",
+       "end": "08:30",
+       "room": "101H"
+      }
+     ],
+     "teacher": null
+    }
+   ],
+   "periods": [
+    1,
+    2,
+    3
+   ],
+   "electiveCategories": [
+    "Electiva de Contexto I",
+    "Electiva de Contexto II",
+    "Electiva de Contexto III"
+   ]
+  },
+  {
+   "code": "63741",
+   "name": "Cultura del Carnaval",
+   "semester": 1,
+   "isElective": true,
+   "groups": [
+    {
+     "number": "2",
+     "sessions": [
+      {
+       "day": "Mié",
+       "start": "16:30",
+       "end": "18:30",
+       "room": "206E"
+      }
+     ],
+     "teacher": null
+    },
+    {
+     "number": "13",
+     "sessions": [
+      {
+       "day": "Lun",
+       "start": "16:30",
+       "end": "18:30",
+       "room": "305E"
+      }
+     ],
+     "teacher": null
+    }
+   ],
+   "periods": [
+    1,
+    2,
+    3
+   ],
+   "electiveCategories": [
+    "Electiva de Contexto I",
+    "Electiva de Contexto II",
+    "Electiva de Contexto III"
+   ]
+  },
+  {
+   "code": "63780",
+   "name": "Gerencia Publica y Politicas Sociales",
+   "semester": 1,
+   "isElective": true,
+   "groups": [
+    {
+     "number": "13",
+     "sessions": [
+      {
+       "day": "Lun",
+       "start": "08:30",
+       "end": "10:30",
+       "room": "603D"
+      }
+     ],
+     "teacher": null
+    },
+    {
+     "number": "14",
+     "sessions": [
+      {
+       "day": "Mar",
+       "start": "14:30",
+       "end": "16:30",
+       "room": "607A"
+      }
+     ],
+     "teacher": null
+    }
+   ],
+   "periods": [
+    1,
+    2,
+    3
+   ],
+   "electiveCategories": [
+    "Electiva de Contexto I",
+    "Electiva de Contexto II",
+    "Electiva de Contexto III"
+   ]
+  },
+  {
+   "code": "63787",
+   "name": "Movimiento Social de Mujeres y Paz",
+   "semester": 1,
+   "isElective": true,
+   "groups": [
+    {
+     "number": "13",
+     "sessions": [
+      {
+       "day": "Jue",
+       "start": "10:30",
+       "end": "12:30",
+       "room": "205D"
+      }
+     ],
+     "teacher": null
+    }
+   ],
+   "periods": [
+    1,
+    2,
+    3
+   ],
+   "electiveCategories": [
+    "Electiva de Contexto I",
+    "Electiva de Contexto II",
+    "Electiva de Contexto III"
+   ]
+  },
+  {
+   "code": "63789",
+   "name": "Otto Neurath : Economia, Sociologia y Filosofia",
+   "semester": 1,
+   "isElective": true,
+   "groups": [
+    {
+     "number": "13",
+     "sessions": [
+      {
+       "day": "Mié",
+       "start": "10:30",
+       "end": "12:30",
+       "room": "501A"
+      }
+     ],
+     "teacher": null
+    }
+   ],
+   "periods": [
+    1,
+    2,
+    3
+   ],
+   "electiveCategories": [
+    "Electiva de Contexto I",
+    "Electiva de Contexto II",
+    "Electiva de Contexto III"
+   ]
+  },
+  {
+   "code": "63792",
+   "name": "Analisis Sociologico de la Novela Neopolicial Latinoamericana",
+   "semester": 1,
+   "isElective": true,
+   "groups": [
+    {
+     "number": "13",
+     "sessions": [
+      {
+       "day": "Lun",
+       "start": "08:30",
+       "end": "10:30",
+       "room": "403H"
+      }
+     ],
+     "teacher": null
+    }
+   ],
+   "periods": [
+    1,
+    2,
+    3
+   ],
+   "electiveCategories": [
+    "Electiva de Contexto I",
+    "Electiva de Contexto II",
+    "Electiva de Contexto III"
+   ]
+  },
+  {
+   "code": "64712",
+   "name": "Geografia del Caribe",
+   "semester": 1,
+   "isElective": true,
+   "groups": [
+    {
+     "number": "13",
+     "sessions": [
+      {
+       "day": "Mié",
+       "start": "14:30",
+       "end": "16:30",
+       "room": "305D"
+      }
+     ],
+     "teacher": null
+    },
+    {
+     "number": "14",
+     "sessions": [
+      {
+       "day": "Jue",
+       "start": "14:30",
+       "end": "16:30",
+       "room": "106D"
+      }
+     ],
+     "teacher": null
+    }
+   ],
+   "periods": [
+    1,
+    2,
+    3
+   ],
+   "electiveCategories": [
+    "Electiva de Contexto I",
+    "Electiva de Contexto II",
+    "Electiva de Contexto III"
+   ]
+  },
+  {
+   "code": "64714",
+   "name": "Planificación del Desarrollo Territorial",
+   "semester": 1,
+   "isElective": true,
+   "groups": [
+    {
+     "number": "13",
+     "sessions": [
+      {
+       "day": "Lun",
+       "start": "10:30",
+       "end": "12:30",
+       "room": "319H"
+      }
+     ],
+     "teacher": null
+    }
+   ],
+   "periods": [
+    1,
+    2,
+    3
+   ],
+   "electiveCategories": [
+    "Electiva de Contexto I",
+    "Electiva de Contexto II",
+    "Electiva de Contexto III"
+   ]
+  },
+  {
+   "code": "65110",
+   "name": "Introducción al Derecho",
+   "semester": 1,
+   "isElective": false,
+   "groups": [
+    {
+     "number": "1",
+     "sessions": [
+      {
+       "day": "Lun",
+       "start": "08:30",
+       "end": "11:30",
+       "room": "306H"
+      }
+     ],
+     "teacher": null
+    },
+    {
+     "number": "2",
+     "sessions": [
+      {
+       "day": "Jue",
+       "start": "06:30",
+       "end": "09:30",
+       "room": "219H"
+      }
+     ],
+     "teacher": null
+    },
+    {
+     "number": "3",
+     "sessions": [
+      {
+       "day": "Mar",
+       "start": "09:30",
+       "end": "12:30",
+       "room": "609D"
+      }
+     ],
+     "teacher": null
+    },
+    {
+     "number": "4",
+     "sessions": [
+      {
+       "day": "Lun",
+       "start": "06:30",
+       "end": "09:30",
+       "room": "408H"
+      }
+     ],
+     "teacher": null
+    },
+    {
+     "number": "5",
+     "sessions": [
+      {
+       "day": "Vie",
+       "start": "15:30",
+       "end": "18:30",
+       "room": "109H"
+      }
+     ],
+     "teacher": null
+    },
+    {
+     "number": "6",
+     "sessions": [
+      {
+       "day": "Mié",
+       "start": "06:30",
+       "end": "09:30",
+       "room": "210H"
+      }
+     ],
+     "teacher": null
+    }
+   ],
+   "periods": [
+    1
+   ],
+   "credits": 3,
+   "prerequisites": []
+  },
+  {
+   "code": "65111",
+   "name": "Derecho Civil Personas",
+   "semester": 1,
+   "isElective": false,
+   "groups": [
+    {
+     "number": "1",
+     "sessions": [
+      {
+       "day": "Mié",
+       "start": "06:30",
+       "end": "09:30",
+       "room": "201H"
+      }
+     ],
+     "teacher": null
+    },
+    {
+     "number": "2",
+     "sessions": [
+      {
+       "day": "Mié",
+       "start": "09:30",
+       "end": "12:30",
+       "room": "201H"
+      }
+     ],
+     "teacher": null
+    },
+    {
+     "number": "3",
+     "sessions": [
+      {
+       "day": "Lun",
+       "start": "09:30",
+       "end": "12:30",
+       "room": "219H"
+      }
+     ],
+     "teacher": null
+    },
+    {
+     "number": "4",
+     "sessions": [
+      {
+       "day": "Jue",
+       "start": "06:30",
+       "end": "09:30",
+       "room": "312H"
+      }
+     ],
+     "teacher": null
+    },
+    {
+     "number": "5",
+     "sessions": [
+      {
+       "day": "Mié",
+       "start": "06:30",
+       "end": "09:30",
+       "room": "201G"
+      }
+     ],
+     "teacher": null
+    },
+    {
+     "number": "6",
+     "sessions": [
+      {
+       "day": "Vie",
+       "start": "09:30",
+       "end": "12:30",
+       "room": "403H"
+      }
+     ],
+     "teacher": null
+    }
+   ],
+   "periods": [
+    1
+   ],
+   "credits": 3,
+   "prerequisites": []
+  },
+  {
+   "code": "65112",
+   "name": "Derecho Romano",
+   "semester": 1,
+   "isElective": false,
+   "groups": [
+    {
+     "number": "1",
+     "sessions": [
+      {
+       "day": "Jue",
+       "start": "12:30",
+       "end": "14:30",
+       "room": "314H"
+      }
+     ],
+     "teacher": null
+    },
+    {
+     "number": "2",
+     "sessions": [
+      {
+       "day": "Mar",
+       "start": "08:30",
+       "end": "10:30",
+       "room": "209H"
+      }
+     ],
+     "teacher": null
+    },
+    {
+     "number": "3",
+     "sessions": [
+      {
+       "day": "Mié",
+       "start": "06:30",
+       "end": "08:30",
+       "room": "219H"
+      }
+     ],
+     "teacher": null
+    },
+    {
+     "number": "4",
+     "sessions": [
+      {
+       "day": "Vie",
+       "start": "13:30",
+       "end": "15:30",
+       "room": "403H"
+      }
+     ],
+     "teacher": null
+    },
+    {
+     "number": "5",
+     "sessions": [
+      {
+       "day": "Lun",
+       "start": "06:30",
+       "end": "08:30",
+       "room": "301H"
+      }
+     ],
+     "teacher": null
+    },
+    {
+     "number": "6",
+     "sessions": [
+      {
+       "day": "Lun",
+       "start": "06:30",
+       "end": "08:30",
+       "room": "310H"
+      }
+     ],
+     "teacher": null
+    }
+   ],
+   "periods": [
+    1
+   ],
+   "credits": 2,
+   "prerequisites": []
+  },
+  {
+   "code": "65164",
+   "name": "Lectura y Escritura Crítica",
+   "semester": 1,
+   "isElective": false,
+   "groups": [
+    {
+     "number": "1",
+     "sessions": [
+      {
+       "day": "Jue",
+       "start": "08:30",
+       "end": "10:30",
+       "room": "218H"
+      }
+     ],
+     "teacher": null
+    },
+    {
+     "number": "2",
+     "sessions": [
+      {
+       "day": "Lun",
+       "start": "06:30",
+       "end": "08:30",
+       "room": "606D"
+      }
+     ],
+     "teacher": null
+    },
+    {
+     "number": "3",
+     "sessions": [
+      {
+       "day": "Jue",
+       "start": "06:30",
+       "end": "08:30",
+       "room": "203H"
+      }
+     ],
+     "teacher": null
+    },
+    {
+     "number": "4",
+     "sessions": [
+      {
+       "day": "Vie",
+       "start": "16:30",
+       "end": "18:30",
+       "room": "204H"
+      }
+     ],
+     "teacher": null
+    },
+    {
+     "number": "5",
+     "sessions": [
+      {
+       "day": "Mar",
+       "start": "08:30",
+       "end": "10:30",
+       "room": "606D"
+      }
+     ],
+     "teacher": null
+    },
+    {
+     "number": "6",
+     "sessions": [
+      {
+       "day": "Mar",
+       "start": "14:30",
+       "end": "16:30",
+       "room": "211H"
+      }
+     ],
+     "teacher": null
+    }
+   ],
+   "periods": [
+    1
+   ],
+   "credits": 2,
+   "prerequisites": []
+  },
+  {
+   "code": "65785",
+   "name": "Derecho Constitucional",
+   "semester": 1,
+   "isElective": true,
+   "groups": [
+    {
+     "number": "2",
+     "sessions": [
+      {
+       "day": "Mié",
+       "start": "16:30",
+       "end": "18:30",
+       "room": "P1"
+      }
+     ],
+     "teacher": null
+    },
+    {
+     "number": "36",
+     "sessions": [
+      {
+       "day": "Vie",
+       "start": "08:30",
+       "end": "10:30",
+       "room": "406H"
+      }
+     ],
+     "teacher": null
+    }
+   ],
+   "periods": [
+    1,
+    2,
+    3
+   ],
+   "electiveCategories": [
+    "Electiva de Contexto I",
+    "Electiva de Contexto II",
+    "Electiva de Contexto III"
+   ]
+  },
+  {
+   "code": "65822",
+   "name": "Política y Legislación Ambiental Marina",
+   "semester": 1,
+   "isElective": true,
+   "groups": [
+    {
+     "number": "13",
+     "sessions": [
+      {
+       "day": "Mar",
+       "start": "08:30",
+       "end": "10:30",
+       "room": "405H"
+      }
+     ],
+     "teacher": null
+    },
+    {
+     "number": "14",
+     "sessions": [
+      {
+       "day": "Lun",
+       "start": "08:30",
+       "end": "10:30",
+       "room": "406H"
+      }
+     ],
+     "teacher": null
+    }
+   ],
+   "periods": [
+    1,
+    2,
+    3
+   ],
+   "electiveCategories": [
+    "Electiva de Contexto I",
+    "Electiva de Contexto II",
+    "Electiva de Contexto III"
+   ]
+  },
+  {
+   "code": "70747",
+   "name": "Liderazgo Organizacional",
+   "semester": 1,
+   "isElective": true,
+   "groups": [
+    {
+     "number": "13",
+     "sessions": [
+      {
+       "day": "Mar",
+       "start": "06:30",
+       "end": "08:30",
+       "room": "407D"
+      }
+     ],
+     "teacher": null
+    },
+    {
+     "number": "14",
+     "sessions": [
+      {
+       "day": "Mié",
+       "start": "06:30",
+       "end": "08:30",
+       "room": "107D"
+      }
+     ],
+     "teacher": null
+    }
+   ],
+   "periods": [
+    1,
+    2,
+    3
+   ],
+   "electiveCategories": [
+    "Electiva de Contexto I",
+    "Electiva de Contexto II",
+    "Electiva de Contexto III"
+   ]
+  },
+  {
+   "code": "70749",
+   "name": "Modelos de Gestion de Calidad",
+   "semester": 1,
+   "isElective": true,
+   "groups": [
+    {
+     "number": "1",
+     "sessions": [
+      {
+       "day": "Mar",
+       "start": "06:30",
+       "end": "08:30",
+       "room": "205D"
+      }
+     ],
+     "teacher": null
+    }
+   ],
+   "periods": [
+    1,
+    2,
+    3
+   ],
+   "electiveCategories": [
+    "Electiva de Contexto I",
+    "Electiva de Contexto II",
+    "Electiva de Contexto III"
+   ]
+  },
+  {
+   "code": "70752",
+   "name": "Introducción a las Computadoras y a la Programación",
+   "semester": 1,
+   "isElective": true,
+   "groups": [
+    {
+     "number": "11",
+     "sessions": [
+      {
+       "day": "Jue",
+       "start": "16:30",
+       "end": "18:30",
+       "room": "101D"
+      }
+     ],
+     "teacher": null
+    }
+   ],
+   "periods": [
+    1,
+    2,
+    3
+   ],
+   "electiveCategories": [
+    "Electiva de Contexto I",
+    "Electiva de Contexto II",
+    "Electiva de Contexto III"
+   ]
+  },
+  {
+   "code": "70781",
+   "name": "Formulacion y Gestion de Proyectos",
+   "semester": 1,
+   "isElective": true,
+   "groups": [
+    {
+     "number": "13",
+     "sessions": [
+      {
+       "day": "Jue",
+       "start": "10:30",
+       "end": "12:30",
+       "room": "104H"
+      }
+     ],
+     "teacher": null
+    }
+   ],
+   "periods": [
+    1,
+    2,
+    3
+   ],
+   "electiveCategories": [
+    "Electiva de Contexto I",
+    "Electiva de Contexto II",
+    "Electiva de Contexto III"
+   ]
+  },
+  {
+   "code": "70860",
+   "name": "Emprendimiento e Innovacion",
+   "semester": 1,
+   "isElective": true,
+   "groups": [
+    {
+     "number": "14",
+     "sessions": [
+      {
+       "day": "Vie",
+       "start": "06:30",
+       "end": "08:30",
+       "room": "206D"
+      }
+     ],
+     "teacher": null
+    }
+   ],
+   "periods": [
+    1,
+    2,
+    3
+   ],
+   "electiveCategories": [
+    "Electiva de Contexto I",
+    "Electiva de Contexto II",
+    "Electiva de Contexto III"
+   ]
+  },
+  {
+   "code": "70885",
+   "name": "Marketing Digital",
+   "semester": 1,
+   "isElective": true,
+   "groups": [
+    {
+     "number": "13",
+     "sessions": [
+      {
+       "day": "Jue",
+       "start": "18:30",
+       "end": "20:30",
+       "room": "210H"
+      }
+     ],
+     "teacher": null
+    },
+    {
+     "number": "14",
+     "sessions": [
+      {
+       "day": "Vie",
+       "start": "06:30",
+       "end": "08:30",
+       "room": "507H"
+      }
+     ],
+     "teacher": null
+    }
+   ],
+   "periods": [
+    1,
+    2,
+    3
+   ],
+   "electiveCategories": [
+    "Electiva de Contexto I",
+    "Electiva de Contexto II",
+    "Electiva de Contexto III"
+   ]
+  },
+  {
+   "code": "70922",
+   "name": "Cultura Ambiental",
+   "semester": 1,
+   "isElective": true,
+   "groups": [
+    {
+     "number": "13",
+     "sessions": [
+      {
+       "day": "Lun",
+       "start": "08:30",
+       "end": "10:30",
+       "room": "507H"
+      }
+     ],
+     "teacher": null
+    }
+   ],
+   "periods": [
+    1,
+    2,
+    3
+   ],
+   "electiveCategories": [
+    "Electiva de Contexto I",
+    "Electiva de Contexto II",
+    "Electiva de Contexto III"
+   ]
+  },
+  {
+   "code": "70923",
+   "name": "Administracion e Ingenieria",
+   "semester": 1,
+   "isElective": true,
+   "groups": [
+    {
+     "number": "14",
+     "sessions": [
+      {
+       "day": "Mié",
+       "start": "18:30",
+       "end": "20:30",
+       "room": "315H"
+      }
+     ],
+     "teacher": null
+    },
+    {
+     "number": "15",
+     "sessions": [
+      {
+       "day": "Lun",
+       "start": "12:30",
+       "end": "14:30",
+       "room": "404H"
+      }
+     ],
+     "teacher": null
+    },
+    {
+     "number": "16",
+     "sessions": [
+      {
+       "day": "Lun",
+       "start": "12:30",
+       "end": "14:30",
+       "room": "503H"
+      }
+     ],
+     "teacher": null
+    }
+   ],
+   "periods": [
+    1,
+    2,
+    3
+   ],
+   "electiveCategories": [
+    "Electiva de Contexto I",
+    "Electiva de Contexto II",
+    "Electiva de Contexto III"
+   ]
+  },
+  {
+   "code": "70925",
+   "name": "Competitividad Organizacional",
+   "semester": 1,
+   "isElective": true,
+   "groups": [
+    {
+     "number": "13",
+     "sessions": [
+      {
+       "day": "Jue",
+       "start": "12:30",
+       "end": "14:30",
+       "room": "607A"
+      }
+     ],
+     "teacher": null
+    }
+   ],
+   "periods": [
+    1,
+    2,
+    3
+   ],
+   "electiveCategories": [
+    "Electiva de Contexto I",
+    "Electiva de Contexto II",
+    "Electiva de Contexto III"
+   ]
+  },
+  {
+   "code": "70926",
+   "name": "Emprendimiento e Innovacion Social",
+   "semester": 1,
+   "isElective": true,
+   "groups": [
+    {
+     "number": "13",
+     "sessions": [
+      {
+       "day": "Jue",
+       "start": "18:30",
+       "end": "20:30",
+       "room": "504A"
+      }
+     ],
+     "teacher": null
+    }
+   ],
+   "periods": [
+    1,
+    2,
+    3
+   ],
+   "electiveCategories": [
+    "Electiva de Contexto I",
+    "Electiva de Contexto II",
+    "Electiva de Contexto III"
+   ]
+  },
+  {
+   "code": "72763",
+   "name": "Creatividad e Innovación",
+   "semester": 1,
+   "isElective": true,
+   "groups": [
+    {
+     "number": "13",
+     "sessions": [
+      {
+       "day": "Mié",
+       "start": "08:30",
+       "end": "10:30",
+       "room": "403E"
+      }
+     ],
+     "teacher": null
+    },
+    {
+     "number": "14",
+     "sessions": [
+      {
+       "day": "Mié",
+       "start": "10:30",
+       "end": "12:30",
+       "room": "403E"
+      }
+     ],
+     "teacher": null
+    }
+   ],
+   "periods": [
+    1,
+    2,
+    3
+   ],
+   "electiveCategories": [
+    "Electiva de Contexto I",
+    "Electiva de Contexto II",
+    "Electiva de Contexto III"
+   ]
+  },
+  {
+   "code": "72764",
+   "name": "Principios de Contaminación Ambiental",
+   "semester": 1,
+   "isElective": true,
+   "groups": [
+    {
+     "number": "13",
+     "sessions": [
+      {
+       "day": "Mié",
+       "start": "06:30",
+       "end": "08:30",
+       "room": "312H"
+      }
+     ],
+     "teacher": null
+    },
+    {
+     "number": "14",
+     "sessions": [
+      {
+       "day": "Jue",
+       "start": "12:30",
+       "end": "14:30",
+       "room": "P1"
+      }
+     ],
+     "teacher": null
+    }
+   ],
+   "periods": [
+    1,
+    2,
+    3
+   ],
+   "electiveCategories": [
+    "Electiva de Contexto I",
+    "Electiva de Contexto II",
+    "Electiva de Contexto III"
+   ]
+  },
+  {
+   "code": "72795",
+   "name": "Procesos Electroquimicos",
+   "semester": 1,
+   "isElective": true,
+   "groups": [
+    {
+     "number": "13",
+     "sessions": [
+      {
+       "day": "Mar",
+       "start": "12:30",
+       "end": "14:30",
+       "room": "304H"
+      }
+     ],
+     "teacher": null
+    }
+   ],
+   "periods": [
+    1,
+    2,
+    3
+   ],
+   "electiveCategories": [
+    "Electiva de Contexto I",
+    "Electiva de Contexto II",
+    "Electiva de Contexto III"
+   ]
+  },
+  {
+   "code": "73723",
+   "name": "Emprendimiento",
+   "semester": 1,
+   "isElective": true,
+   "groups": [
+    {
+     "number": "13",
+     "sessions": [
+      {
+       "day": "Mié",
+       "start": "18:30",
+       "end": "20:30",
+       "room": "502A"
+      }
+     ],
+     "teacher": null
+    },
+    {
+     "number": "14",
+     "sessions": [
+      {
+       "day": "Jue",
+       "start": "18:30",
+       "end": "20:30",
+       "room": "404A"
+      }
+     ],
+     "teacher": null
+    }
+   ],
+   "periods": [
+    1,
+    2,
+    3
+   ],
+   "electiveCategories": [
+    "Electiva de Contexto I",
+    "Electiva de Contexto II",
+    "Electiva de Contexto III"
+   ]
+  },
+  {
+   "code": "73771",
+   "name": "Innovacion Social y Extension Rural en el Departamento del Atlantico",
+   "semester": 1,
+   "isElective": true,
+   "groups": [
+    {
+     "number": "13",
+     "sessions": [
+      {
+       "day": "Mié",
+       "start": "14:30",
+       "end": "16:30",
+       "room": "406H"
+      }
+     ],
+     "teacher": null
+    }
+   ],
+   "periods": [
+    1,
+    2,
+    3
+   ],
+   "electiveCategories": [
+    "Electiva de Contexto I",
+    "Electiva de Contexto II",
+    "Electiva de Contexto III"
+   ]
+  },
+  {
+   "code": "52151",
+   "name": "Economía Política",
+   "semester": 2,
+   "isElective": false,
+   "groups": [
+    {
+     "number": "1",
+     "sessions": [
+      {
+       "day": "Vie",
+       "start": "08:30",
+       "end": "10:30",
+       "room": "606D"
+      }
+     ],
+     "teacher": null
+    },
+    {
+     "number": "2",
+     "sessions": [
+      {
+       "day": "Mié",
+       "start": "06:30",
+       "end": "08:30",
+       "room": "309H"
+      }
+     ],
+     "teacher": null
+    },
+    {
+     "number": "3",
+     "sessions": [
+      {
+       "day": "Lun",
+       "start": "18:30",
+       "end": "20:30",
+       "room": "203H"
+      }
+     ],
+     "teacher": null
+    },
+    {
+     "number": "4",
+     "sessions": [
+      {
+       "day": "Vie",
+       "start": "16:30",
+       "end": "18:30",
+       "room": "206H"
+      }
+     ],
+     "teacher": null
+    },
+    {
+     "number": "5",
+     "sessions": [
+      {
+       "day": "Mar",
+       "start": "09:30",
+       "end": "12:30",
+       "room": "101H"
+      }
+     ],
+     "teacher": null
+    },
+    {
+     "number": "6",
+     "sessions": [
+      {
+       "day": "Lun",
+       "start": "06:30",
+       "end": "08:30",
+       "room": "403H"
+      }
+     ],
+     "teacher": null
+    }
+   ],
+   "periods": [
+    2
+   ],
+   "credits": 2,
+   "prerequisites": []
+  },
+  {
+   "code": "60170",
+   "name": "Lógica",
+   "semester": 2,
+   "isElective": false,
+   "groups": [
+    {
+     "number": "1",
+     "sessions": [
+      {
+       "day": "Mié",
+       "start": "08:30",
+       "end": "10:30",
+       "room": "203H"
+      }
+     ],
+     "teacher": null
+    },
+    {
+     "number": "2",
+     "sessions": [
+      {
+       "day": "Mar",
+       "start": "08:30",
+       "end": "10:30",
+       "room": "306H"
+      }
+     ],
+     "teacher": null
+    },
+    {
+     "number": "3",
+     "sessions": [
+      {
+       "day": "Mié",
+       "start": "18:30",
+       "end": "20:30",
+       "room": "204H"
+      }
+     ],
+     "teacher": null
+    },
+    {
+     "number": "4",
+     "sessions": [
+      {
+       "day": "Vie",
+       "start": "09:30",
+       "end": "11:30",
+       "room": "601D"
+      }
+     ],
+     "teacher": null
+    },
+    {
+     "number": "5",
+     "sessions": [
+      {
+       "day": "Mar",
+       "start": "06:30",
+       "end": "08:30",
+       "room": "202H"
+      }
+     ],
+     "teacher": null
+    },
+    {
+     "number": "6",
+     "sessions": [
+      {
+       "day": "Lun",
+       "start": "12:30",
+       "end": "14:30",
+       "room": "407H"
+      }
+     ],
+     "teacher": null
+    },
+    {
+     "number": "15",
+     "sessions": [
+      {
+       "day": "Jue",
+       "start": "08:30",
+       "end": "10:30",
+       "room": "408H"
+      }
+     ],
+     "teacher": null
+    },
+    {
+     "number": "16",
+     "sessions": [
+      {
+       "day": "Jue",
+       "start": "12:30",
+       "end": "14:30",
+       "room": "102H"
+      }
+     ],
+     "teacher": null
+    }
+   ],
+   "periods": [
+    2
+   ],
+   "credits": 2,
+   "prerequisites": []
+  },
+  {
+   "code": "63132",
+   "name": "Metodología II",
+   "semester": 2,
+   "isElective": false,
+   "groups": [
+    {
+     "number": "1",
+     "sessions": [
+      {
+       "day": "Jue",
+       "start": "08:30",
+       "end": "10:30",
+       "room": "203H"
+      }
+     ],
+     "teacher": null
+    },
+    {
+     "number": "2",
+     "sessions": [
+      {
+       "day": "Mié",
+       "start": "10:30",
+       "end": "12:30",
+       "room": "301H"
+      }
+     ],
+     "teacher": null
+    },
+    {
+     "number": "3",
+     "sessions": [
+      {
+       "day": "Mar",
+       "start": "18:30",
+       "end": "20:30",
+       "room": "301H"
+      }
+     ],
+     "teacher": null
+    },
+    {
+     "number": "4",
+     "sessions": [
+      {
+       "day": "Jue",
+       "start": "12:30",
+       "end": "14:30",
+       "room": "219H"
+      }
+     ],
+     "teacher": null
+    },
+    {
+     "number": "5",
+     "sessions": [
+      {
+       "day": "Vie",
+       "start": "06:30",
+       "end": "08:30",
+       "room": "213H"
+      }
+     ],
+     "teacher": null
+    },
+    {
+     "number": "6",
+     "sessions": [
+      {
+       "day": "Mar",
+       "start": "06:30",
+       "end": "08:30",
+       "room": "305H"
+      }
+     ],
+     "teacher": null
+    }
+   ],
+   "periods": [
+    2
+   ],
+   "credits": 2,
+   "prerequisites": [
+    "63130"
+   ]
+  },
+  {
+   "code": "65113",
+   "name": "Teoría del Derecho",
+   "semester": 2,
+   "isElective": false,
+   "groups": [
+    {
+     "number": "1",
+     "sessions": [
+      {
+       "day": "Jue",
+       "start": "10:30",
+       "end": "12:30",
+       "room": "203H"
+      }
+     ],
+     "teacher": null
+    },
+    {
+     "number": "2",
+     "sessions": [
+      {
+       "day": "Mar",
+       "start": "06:30",
+       "end": "08:30",
+       "room": "211H"
+      }
+     ],
+     "teacher": null
+    },
+    {
+     "number": "3",
+     "sessions": [
+      {
+       "day": "Jue",
+       "start": "18:30",
+       "end": "20:30",
+       "room": "204H"
+      }
+     ],
+     "teacher": null
+    },
+    {
+     "number": "4",
+     "sessions": [
+      {
+       "day": "Mar",
+       "start": "14:30",
+       "end": "16:30",
+       "room": "203H"
+      }
+     ],
+     "teacher": null
+    },
+    {
+     "number": "5",
+     "sessions": [
+      {
+       "day": "Vie",
+       "start": "08:30",
+       "end": "10:30",
+       "room": "311H"
+      }
+     ],
+     "teacher": null
+    },
+    {
+     "number": "6",
+     "sessions": [
+      {
+       "day": "Mié",
+       "start": "06:30",
+       "end": "08:30",
+       "room": "318H"
+      }
+     ],
+     "teacher": null
+    }
+   ],
+   "periods": [
+    2
+   ],
+   "credits": 2,
+   "prerequisites": [
+    "65110"
+   ]
+  },
+  {
+   "code": "65114",
+   "name": "Derecho Constitucional General",
+   "semester": 2,
+   "isElective": false,
+   "groups": [
+    {
+     "number": "1",
+     "sessions": [
+      {
+       "day": "Vie",
+       "start": "18:30",
+       "end": "21:30",
+       "room": "309H"
+      }
+     ],
+     "teacher": null
+    },
+    {
+     "number": "2",
+     "sessions": [
+      {
+       "day": "Lun",
+       "start": "06:30",
+       "end": "09:30",
+       "room": "305D"
+      }
+     ],
+     "teacher": null
+    },
+    {
+     "number": "3",
+     "sessions": [
+      {
+       "day": "Lun",
+       "start": "06:30",
+       "end": "09:30",
+       "room": "209H"
+      }
+     ],
+     "teacher": null
+    },
+    {
+     "number": "4",
+     "sessions": [
+      {
+       "day": "Mié",
+       "start": "18:30",
+       "end": "21:30",
+       "room": "603D"
+      }
+     ],
+     "teacher": null
+    },
+    {
+     "number": "5",
+     "sessions": [
+      {
+       "day": "Lun",
+       "start": "09:30",
+       "end": "12:30",
+       "room": "313H"
+      }
+     ],
+     "teacher": null
+    },
+    {
+     "number": "6",
+     "sessions": [
+      {
+       "day": "Vie",
+       "start": "06:30",
+       "end": "09:30",
+       "room": "403H"
+      }
+     ],
+     "teacher": null
+    }
+   ],
+   "periods": [
+    2
+   ],
+   "credits": 3,
+   "prerequisites": []
+  },
+  {
+   "code": "65115",
+   "name": "Teoría de los Derechos Reales",
+   "semester": 2,
+   "isElective": false,
+   "groups": [
+    {
+     "number": "1",
+     "sessions": [
+      {
+       "day": "Mar",
+       "start": "09:30",
+       "end": "12:30",
+       "room": "204H"
+      }
+     ],
+     "teacher": null
+    },
+    {
+     "number": "2",
+     "sessions": [
+      {
+       "day": "Jue",
+       "start": "12:30",
+       "end": "15:30",
+       "room": "309H"
+      }
+     ],
+     "teacher": null
+    },
+    {
+     "number": "3",
+     "sessions": [
+      {
+       "day": "Mar",
+       "start": "06:30",
+       "end": "09:30",
+       "room": "214H"
+      }
+     ],
+     "teacher": null
+    },
+    {
+     "number": "4",
+     "sessions": [
+      {
+       "day": "Mar",
+       "start": "18:30",
+       "end": "21:30",
+       "room": "504D"
+      }
+     ],
+     "teacher": null
+    },
+    {
+     "number": "5",
+     "sessions": [
+      {
+       "day": "Lun",
+       "start": "06:30",
+       "end": "09:30",
+       "room": "101H"
+      }
+     ],
+     "teacher": null
+    },
+    {
+     "number": "6",
+     "sessions": [
+      {
+       "day": "Lun",
+       "start": "15:30",
+       "end": "18:30",
+       "room": "109H"
+      }
+     ],
+     "teacher": null
+    }
+   ],
+   "periods": [
+    2
+   ],
+   "credits": 3,
+   "prerequisites": [
+    "65111"
+   ]
+  },
+  {
+   "code": "60171",
+   "name": "Ética",
+   "semester": 3,
+   "isElective": false,
+   "groups": [
+    {
+     "number": "1",
+     "sessions": [
+      {
+       "day": "Vie",
+       "start": "18:30",
+       "end": "20:30",
+       "room": "206H"
+      }
+     ],
+     "teacher": null
+    },
+    {
+     "number": "2",
+     "sessions": [
+      {
+       "day": "Lun",
+       "start": "18:30",
+       "end": "20:30",
+       "room": "205H"
+      }
+     ],
+     "teacher": null
+    },
+    {
+     "number": "3",
+     "sessions": [
+      {
+       "day": "Mié",
+       "start": "12:30",
+       "end": "14:30",
+       "room": "201G"
+      }
+     ],
+     "teacher": null
+    },
+    {
+     "number": "4",
+     "sessions": [
+      {
+       "day": "Jue",
+       "start": "16:30",
+       "end": "18:30",
+       "room": "109H"
+      }
+     ],
+     "teacher": null
+    },
+    {
+     "number": "5",
+     "sessions": [
+      {
+       "day": "Lun",
+       "start": "06:30",
+       "end": "08:30",
+       "room": "306H"
+      }
+     ],
+     "teacher": null
+    }
+   ],
+   "periods": [
+    3
+   ],
+   "credits": 2,
+   "prerequisites": [
+    "60170"
+   ]
+  },
+  {
+   "code": "65116",
+   "name": "Derecho Civil Obligaciones I",
+   "semester": 3,
+   "isElective": false,
+   "groups": [
+    {
+     "number": "1",
+     "sessions": [
+      {
+       "day": "Lun",
+       "start": "08:30",
+       "end": "10:30",
+       "room": "204H"
+      }
+     ],
+     "teacher": null
+    },
+    {
+     "number": "2",
+     "sessions": [
+      {
+       "day": "Lun",
+       "start": "06:30",
+       "end": "08:30",
+       "room": "214H"
+      }
+     ],
+     "teacher": null
+    },
+    {
+     "number": "3",
+     "sessions": [
+      {
+       "day": "Vie",
+       "start": "18:30",
+       "end": "20:30",
+       "room": "104H"
+      }
+     ],
+     "teacher": null
+    },
+    {
+     "number": "4",
+     "sessions": [
+      {
+       "day": "Lun",
+       "start": "10:30",
+       "end": "12:30",
+       "room": "202H"
+      }
+     ],
+     "teacher": null
+    },
+    {
+     "number": "5",
+     "sessions": [
+      {
+       "day": "Lun",
+       "start": "12:30",
+       "end": "14:30",
+       "room": "212H"
+      }
+     ],
+     "teacher": null
+    }
+   ],
+   "periods": [
+    3
+   ],
+   "credits": 2,
+   "prerequisites": [
+    "65115"
+   ]
+  },
+  {
+   "code": "65117",
+   "name": "Derecho Constitucional Colombiano I",
+   "semester": 3,
+   "isElective": false,
+   "groups": [
+    {
+     "number": "1",
+     "sessions": [
+      {
+       "day": "Mié",
+       "start": "06:30",
+       "end": "08:30",
+       "room": "204H"
+      }
+     ],
+     "teacher": null
+    },
+    {
+     "number": "2",
+     "sessions": [
+      {
+       "day": "Vie",
+       "start": "10:30",
+       "end": "12:30",
+       "room": "213H"
+      }
+     ],
+     "teacher": null
+    },
+    {
+     "number": "3",
+     "sessions": [
+      {
+       "day": "Jue",
+       "start": "06:30",
+       "end": "08:30",
+       "room": "204H"
+      }
+     ],
+     "teacher": null
+    },
+    {
+     "number": "4",
+     "sessions": [
+      {
+       "day": "Mar",
+       "start": "18:30",
+       "end": "20:30",
+       "room": "104H"
+      }
+     ],
+     "teacher": null
+    },
+    {
+     "number": "5",
+     "sessions": [
+      {
+       "day": "Mié",
+       "start": "18:30",
+       "end": "20:30",
+       "room": "109H"
+      }
+     ],
+     "teacher": null
+    }
+   ],
+   "periods": [
+    3
+   ],
+   "credits": 2,
+   "prerequisites": [
+    "65114"
+   ]
+  },
+  {
+   "code": "65118",
+   "name": "Derecho Comercial General",
+   "semester": 3,
+   "isElective": false,
+   "groups": [
+    {
+     "number": "1",
+     "sessions": [
+      {
+       "day": "Mar",
+       "start": "10:30",
+       "end": "12:30",
+       "room": "104H"
+      }
+     ],
+     "teacher": null
+    },
+    {
+     "number": "2",
+     "sessions": [
+      {
+       "day": "Mar",
+       "start": "06:30",
+       "end": "08:30",
+       "room": "103H"
+      }
+     ],
+     "teacher": null
+    },
+    {
+     "number": "3",
+     "sessions": [
+      {
+       "day": "Mié",
+       "start": "18:30",
+       "end": "20:30",
+       "room": "205H"
+      }
+     ],
+     "teacher": null
+    },
+    {
+     "number": "4",
+     "sessions": [
+      {
+       "day": "Vie",
+       "start": "06:30",
+       "end": "08:30",
+       "room": "219H"
+      }
+     ],
+     "teacher": null
+    },
+    {
+     "number": "5",
+     "sessions": [
+      {
+       "day": "Mié",
+       "start": "16:30",
+       "end": "18:30",
+       "room": "202H"
+      }
+     ],
+     "teacher": null
+    }
+   ],
+   "periods": [
+    3
+   ],
+   "credits": 2,
+   "prerequisites": [
+    "65115"
+   ]
+  },
+  {
+   "code": "65119",
+   "name": "Teoría General del Trabajo Humano y Relación del Trabajo",
+   "semester": 3,
+   "isElective": false,
+   "groups": [
+    {
+     "number": "1",
+     "sessions": [
+      {
+       "day": "Lun",
+       "start": "10:30",
+       "end": "12:30",
+       "room": "204H"
+      }
+     ],
+     "teacher": null
+    },
+    {
+     "number": "2",
+     "sessions": [
+      {
+       "day": "Mié",
+       "start": "14:30",
+       "end": "16:30",
+       "room": "201G"
+      }
+     ],
+     "teacher": null
+    },
+    {
+     "number": "3",
+     "sessions": [
+      {
+       "day": "Mar",
+       "start": "18:30",
+       "end": "20:30",
+       "room": "213H"
+      }
+     ],
+     "teacher": null
+    },
+    {
+     "number": "4",
+     "sessions": [
+      {
+       "day": "Mié",
+       "start": "16:30",
+       "end": "18:30",
+       "room": "210H"
+      }
+     ],
+     "teacher": null
+    },
+    {
+     "number": "5",
+     "sessions": [
+      {
+       "day": "Jue",
+       "start": "12:30",
+       "end": "14:30",
+       "room": "109H"
+      }
+     ],
+     "teacher": null
+    }
+   ],
+   "periods": [
+    3
+   ],
+   "credits": 2,
+   "prerequisites": []
+  },
+  {
+   "code": "65120",
+   "name": "Derecho Penal General I",
+   "semester": 3,
+   "isElective": false,
+   "groups": [
+    {
+     "number": "1",
+     "sessions": [
+      {
+       "day": "Mié",
+       "start": "10:30",
+       "end": "12:30",
+       "room": "203H"
+      }
+     ],
+     "teacher": null
+    },
+    {
+     "number": "2",
+     "sessions": [
+      {
+       "day": "Mar",
+       "start": "08:30",
+       "end": "10:30",
+       "room": "206H"
+      }
+     ],
+     "teacher": null
+    },
+    {
+     "number": "3",
+     "sessions": [
+      {
+       "day": "Lun",
+       "start": "06:30",
+       "end": "08:30",
+       "room": "607D"
+      }
+     ],
+     "teacher": null
+    },
+    {
+     "number": "4",
+     "sessions": [
+      {
+       "day": "Jue",
+       "start": "14:30",
+       "end": "16:30",
+       "room": "109H"
+      }
+     ],
+     "teacher": null
+    },
+    {
+     "number": "5",
+     "sessions": [
+      {
+       "day": "Vie",
+       "start": "10:30",
+       "end": "12:30",
+       "room": "318H"
+      }
+     ],
+     "teacher": null
+    }
+   ],
+   "periods": [
+    3
+   ],
+   "credits": 2,
+   "prerequisites": []
+  },
+  {
+   "code": "65121",
+   "name": "Seminario Técnicas de Análisis Sociojurídicas",
+   "semester": 3,
+   "isElective": false,
+   "groups": [
+    {
+     "number": "1",
+     "sessions": [
+      {
+       "day": "Vie",
+       "start": "08:30",
+       "end": "10:30",
+       "room": "217H"
+      }
+     ],
+     "teacher": null
+    },
+    {
+     "number": "2",
+     "sessions": [
+      {
+       "day": "Mié",
+       "start": "08:30",
+       "end": "10:30",
+       "room": "213H"
+      }
+     ],
+     "teacher": null
+    },
+    {
+     "number": "3",
+     "sessions": [
+      {
+       "day": "Mar",
+       "start": "06:30",
+       "end": "08:30",
+       "room": "304D"
+      }
+     ],
+     "teacher": null
+    },
+    {
+     "number": "4",
+     "sessions": [
+      {
+       "day": "Jue",
+       "start": "18:30",
+       "end": "20:30",
+       "room": "203H"
+      }
+     ],
+     "teacher": null
+    },
+    {
+     "number": "5",
+     "sessions": [
+      {
+       "day": "Vie",
+       "start": "12:30",
+       "end": "14:30",
+       "room": "306H"
+      }
+     ],
+     "teacher": null
+    }
+   ],
+   "periods": [
+    3
+   ],
+   "credits": 2,
+   "prerequisites": []
+  },
+  {
+   "code": "65122",
+   "name": "Teoría General del Proceso",
+   "semester": 3,
+   "isElective": false,
+   "groups": [
+    {
+     "number": "1",
+     "sessions": [
+      {
+       "day": "Vie",
+       "start": "10:30",
+       "end": "12:30",
+       "room": "205H"
+      }
+     ],
+     "teacher": null
+    },
+    {
+     "number": "2",
+     "sessions": [
+      {
+       "day": "Lun",
+       "start": "09:30",
+       "end": "11:30",
+       "room": "213H"
+      }
+     ],
+     "teacher": null
+    },
+    {
+     "number": "3",
+     "sessions": [
+      {
+       "day": "Jue",
+       "start": "18:30",
+       "end": "20:30",
+       "room": "205H"
+      }
+     ],
+     "teacher": null
+    },
+    {
+     "number": "4",
+     "sessions": [
+      {
+       "day": "Lun",
+       "start": "08:30",
+       "end": "10:30",
+       "room": "202H"
+      }
+     ],
+     "teacher": null
+    },
+    {
+     "number": "5",
+     "sessions": [
+      {
+       "day": "Vie",
+       "start": "06:30",
+       "end": "08:30",
+       "room": "206H"
+      }
+     ],
+     "teacher": null
+    }
+   ],
+   "periods": [
+    3
+   ],
+   "credits": 2,
+   "prerequisites": []
+  },
+  {
+   "code": "65123",
+   "name": "Derecho Civil Obligaciones II",
+   "semester": 4,
+   "isElective": false,
+   "groups": [
+    {
+     "number": "1",
+     "sessions": [
+      {
+       "day": "Lun",
+       "start": "06:30",
+       "end": "08:30",
+       "room": "206H"
+      }
+     ],
+     "teacher": null
+    },
+    {
+     "number": "2",
+     "sessions": [
+      {
+       "day": "Mar",
+       "start": "08:30",
+       "end": "10:30",
+       "room": "305H"
+      }
+     ],
+     "teacher": null
+    },
+    {
+     "number": "3",
+     "sessions": [
+      {
+       "day": "Mié",
+       "start": "18:30",
+       "end": "20:30",
+       "room": "206H"
+      }
+     ],
+     "teacher": null
+    },
+    {
+     "number": "4",
+     "sessions": [
+      {
+       "day": "Lun",
+       "start": "10:30",
+       "end": "12:30",
+       "room": "203H"
+      }
+     ],
+     "teacher": null
+    }
+   ],
+   "periods": [
+    4
+   ],
+   "credits": 2,
+   "prerequisites": [
+    "65116"
+   ]
+  },
+  {
+   "code": "65124",
+   "name": "Derecho Constitucional Colombiano II",
+   "semester": 4,
+   "isElective": false,
+   "groups": [
+    {
+     "number": "1",
+     "sessions": [
+      {
+       "day": "Jue",
+       "start": "06:30",
+       "end": "08:30",
+       "room": "205H"
+      }
+     ],
+     "teacher": null
+    },
+    {
+     "number": "2",
+     "sessions": [
+      {
+       "day": "Jue",
+       "start": "08:30",
+       "end": "10:30",
+       "room": "604A"
+      }
+     ],
+     "teacher": null
+    },
+    {
+     "number": "3",
+     "sessions": [
+      {
+       "day": "Lun",
+       "start": "18:30",
+       "end": "20:30",
+       "room": "211H"
+      }
+     ],
+     "teacher": null
+    },
+    {
+     "number": "4",
+     "sessions": [
+      {
+       "day": "Mar",
+       "start": "18:30",
+       "end": "20:30",
+       "room": "205H"
+      }
+     ],
+     "teacher": null
+    }
+   ],
+   "periods": [
+    4
+   ],
+   "credits": 2,
+   "prerequisites": [
+    "65117"
+   ]
+  },
+  {
+   "code": "65125",
+   "name": "Relaciones y Conflictos Individuales de Trabajo",
+   "semester": 4,
+   "isElective": false,
+   "groups": [
+    {
+     "number": "1",
+     "sessions": [
+      {
+       "day": "Jue",
+       "start": "08:30",
+       "end": "10:30",
+       "room": "205H"
+      }
+     ],
+     "teacher": null
+    },
+    {
+     "number": "2",
+     "sessions": [
+      {
+       "day": "Mié",
+       "start": "18:30",
+       "end": "20:30",
+       "room": "201H"
+      }
+     ],
+     "teacher": null
+    },
+    {
+     "number": "3",
+     "sessions": [
+      {
+       "day": "Mar",
+       "start": "18:30",
+       "end": "20:30",
+       "room": "211H"
+      }
+     ],
+     "teacher": null
+    },
+    {
+     "number": "4",
+     "sessions": [
+      {
+       "day": "Jue",
+       "start": "06:30",
+       "end": "08:30",
+       "room": "209H"
+      }
+     ],
+     "teacher": null
+    }
+   ],
+   "periods": [
+    4
+   ],
+   "credits": 2,
+   "prerequisites": [
+    "65119"
+   ]
+  },
+  {
+   "code": "65126",
+   "name": "Derecho Comercial Sociedades",
+   "semester": 4,
+   "isElective": false,
+   "groups": [
+    {
+     "number": "1",
+     "sessions": [
+      {
+       "day": "Mar",
+       "start": "06:30",
+       "end": "09:30",
+       "room": "205H"
+      }
+     ],
+     "teacher": null
+    },
+    {
+     "number": "2",
+     "sessions": [
+      {
+       "day": "Vie",
+       "start": "06:30",
+       "end": "09:30",
+       "room": "301H"
+      }
+     ],
+     "teacher": null
+    },
+    {
+     "number": "3",
+     "sessions": [
+      {
+       "day": "Jue",
+       "start": "18:30",
+       "end": "21:30",
+       "room": "206H"
+      }
+     ],
+     "teacher": null
+    },
+    {
+     "number": "4",
+     "sessions": [
+      {
+       "day": "Vie",
+       "start": "18:30",
+       "end": "21:30",
+       "room": "307D"
+      }
+     ],
+     "teacher": null
+    }
+   ],
+   "periods": [
+    4
+   ],
+   "credits": 3,
+   "prerequisites": [
+    "65118"
+   ]
+  },
+  {
+   "code": "65127",
+   "name": "Derecho Procesal Civil I",
+   "semester": 4,
+   "isElective": false,
+   "groups": [
+    {
+     "number": "1",
+     "sessions": [
+      {
+       "day": "Jue",
+       "start": "14:30",
+       "end": "16:30",
+       "room": "209H"
+      }
+     ],
+     "teacher": null
+    },
+    {
+     "number": "2",
+     "sessions": [
+      {
+       "day": "Jue",
+       "start": "18:30",
+       "end": "20:30",
+       "room": "306H"
+      }
+     ],
+     "teacher": null
+    },
+    {
+     "number": "3",
+     "sessions": [
+      {
+       "day": "Mar",
+       "start": "06:30",
+       "end": "08:30",
+       "room": "218H"
+      }
+     ],
+     "teacher": null
+    },
+    {
+     "number": "4",
+     "sessions": [
+      {
+       "day": "Mié",
+       "start": "18:30",
+       "end": "20:30",
+       "room": "303H"
+      }
+     ],
+     "teacher": null
+    }
+   ],
+   "periods": [
+    4
+   ],
+   "credits": 2,
+   "prerequisites": []
+  },
+  {
+   "code": "65128",
+   "name": "Derecho de la Familia, la Infancia y la Adolescencia",
+   "semester": 4,
+   "isElective": false,
+   "groups": [
+    {
+     "number": "1",
+     "sessions": [
+      {
+       "day": "Mié",
+       "start": "13:30",
+       "end": "16:30",
+       "room": "109H"
+      }
+     ],
+     "teacher": null
+    },
+    {
+     "number": "2",
+     "sessions": [
+      {
+       "day": "Lun",
+       "start": "09:30",
+       "end": "12:30",
+       "room": "101H"
+      }
+     ],
+     "teacher": null
+    },
+    {
+     "number": "3",
+     "sessions": [
+      {
+       "day": "Vie",
+       "start": "18:30",
+       "end": "21:30",
+       "room": "304D"
+      }
+     ],
+     "teacher": null
+    },
+    {
+     "number": "4",
+     "sessions": [
+      {
+       "day": "Jue",
+       "start": "18:30",
+       "end": "21:30",
+       "room": "106D"
+      }
+     ],
+     "teacher": null
+    }
+   ],
+   "periods": [
+    4
+   ],
+   "credits": 3,
+   "prerequisites": [
+    "65111"
+   ]
+  },
+  {
+   "code": "65129",
+   "name": "Mecanismos Alternos de Conflictos",
+   "semester": 4,
+   "isElective": false,
+   "groups": [
+    {
+     "number": "1",
+     "sessions": [
+      {
+       "day": "Lun",
+       "start": "08:30",
+       "end": "10:30",
+       "room": "205H"
+      }
+     ],
+     "teacher": null
+    },
+    {
+     "number": "2",
+     "sessions": [
+      {
+       "day": "Jue",
+       "start": "06:30",
+       "end": "08:30",
+       "room": "313H"
+      }
+     ],
+     "teacher": null
+    },
+    {
+     "number": "3",
+     "sessions": [
+      {
+       "day": "Jue",
+       "start": "16:30",
+       "end": "18:30",
+       "room": "507D"
+      }
+     ],
+     "teacher": null
+    },
+    {
+     "number": "4",
+     "sessions": [
+      {
+       "day": "Lun",
+       "start": "18:30",
+       "end": "20:30",
+       "room": "302H"
+      }
+     ],
+     "teacher": null
+    }
+   ],
+   "periods": [
+    4
+   ],
+   "credits": 2,
+   "prerequisites": []
+  },
+  {
+   "code": "65130",
+   "name": "Derecho Penal General II",
+   "semester": 4,
+   "isElective": false,
+   "groups": [
+    {
+     "number": "1",
+     "sessions": [
+      {
+       "day": "Mar",
+       "start": "10:30",
+       "end": "12:30",
+       "room": "209H"
+      }
+     ],
+     "teacher": null
+    },
+    {
+     "number": "2",
+     "sessions": [
+      {
+       "day": "Vie",
+       "start": "10:30",
+       "end": "12:30",
+       "room": "212H"
+      }
+     ],
+     "teacher": null
+    },
+    {
+     "number": "3",
+     "sessions": [
+      {
+       "day": "Lun",
+       "start": "16:30",
+       "end": "18:30",
+       "room": "218H"
+      }
+     ],
+     "teacher": null
+    },
+    {
+     "number": "4",
+     "sessions": [
+      {
+       "day": "Mar",
+       "start": "06:30",
+       "end": "08:30",
+       "room": "309H"
+      }
+     ],
+     "teacher": null
+    }
+   ],
+   "periods": [
+    4
+   ],
+   "credits": 2,
+   "prerequisites": [
+    "65120"
+   ]
+  },
+  {
+   "code": "65131",
+   "name": "Contratos Civiles y Comerciales I",
+   "semester": 5,
+   "isElective": false,
+   "groups": [
+    {
+     "number": "1",
+     "sessions": [
+      {
+       "day": "Lun",
+       "start": "06:30",
+       "end": "08:30",
+       "room": "103H"
+      }
+     ],
+     "teacher": null
+    },
+    {
+     "number": "2",
+     "sessions": [
+      {
+       "day": "Lun",
+       "start": "10:30",
+       "end": "12:30",
+       "room": "102H"
+      }
+     ],
+     "teacher": null
+    },
+    {
+     "number": "3",
+     "sessions": [
+      {
+       "day": "Mar",
+       "start": "06:30",
+       "end": "08:30",
+       "room": "219H"
+      }
+     ],
+     "teacher": null
+    },
+    {
+     "number": "4",
+     "sessions": [
+      {
+       "day": "Jue",
+       "start": "18:30",
+       "end": "20:30",
+       "room": "219H"
+      }
+     ],
+     "teacher": null
+    }
+   ],
+   "periods": [
+    5
+   ],
+   "credits": 2,
+   "prerequisites": [
+    "65116"
+   ]
+  },
+  {
+   "code": "65132",
+   "name": "Derecho Concursal",
+   "semester": 5,
+   "isElective": false,
+   "groups": [
+    {
+     "number": "1",
+     "sessions": [
+      {
+       "day": "Mar",
+       "start": "10:30",
+       "end": "12:30",
+       "room": "201H"
+      }
+     ],
+     "teacher": null
+    },
+    {
+     "number": "2",
+     "sessions": [
+      {
+       "day": "Lun",
+       "start": "06:30",
+       "end": "08:30",
+       "room": "311H"
+      }
+     ],
+     "teacher": null
+    },
+    {
+     "number": "3",
+     "sessions": [
+      {
+       "day": "Vie",
+       "start": "06:30",
+       "end": "08:30",
+       "room": "218H"
+      }
+     ],
+     "teacher": null
+    },
+    {
+     "number": "4",
+     "sessions": [
+      {
+       "day": "Lun",
+       "start": "18:30",
+       "end": "20:30",
+       "room": "304H"
+      }
+     ],
+     "teacher": null
+    }
+   ],
+   "periods": [
+    5
+   ],
+   "credits": 2,
+   "prerequisites": [
+    "65126"
+   ]
+  },
+  {
+   "code": "65133",
+   "name": "Derecho Administrativo General y Colombiano",
+   "semester": 5,
+   "isElective": false,
+   "groups": [
+    {
+     "number": "1",
+     "sessions": [
+      {
+       "day": "Jue",
+       "start": "10:30",
+       "end": "12:30",
+       "room": "602D"
+      },
+      {
+       "day": "Sáb",
+       "start": "06:30",
+       "end": "08:30",
+       "room": "203H"
+      }
+     ],
+     "teacher": null
+    },
+    {
+     "number": "2",
+     "sessions": [
+      {
+       "day": "Mié",
+       "start": "18:30",
+       "end": "20:30",
+       "room": "309H"
+      },
+      {
+       "day": "Sáb",
+       "start": "10:30",
+       "end": "12:30",
+       "room": "202H"
+      }
+     ],
+     "teacher": null
+    },
+    {
+     "number": "3",
+     "sessions": [
+      {
+       "day": "Jue",
+       "start": "06:30",
+       "end": "08:30",
+       "room": "305D"
+      },
+      {
+       "day": "Vie",
+       "start": "18:30",
+       "end": "20:30",
+       "room": "210H"
+      }
+     ],
+     "teacher": null
+    },
+    {
+     "number": "4",
+     "sessions": [
+      {
+       "day": "Lun",
+       "start": "06:30",
+       "end": "08:30",
+       "room": "205H"
+      },
+      {
+       "day": "Sáb",
+       "start": "08:30",
+       "end": "10:30",
+       "room": "204H"
+      }
+     ],
+     "teacher": null
+    }
+   ],
+   "periods": [
+    5
+   ],
+   "credits": 4,
+   "prerequisites": [
+    "65124"
+   ]
+  },
+  {
+   "code": "65134",
+   "name": "Relaciones y Conflictos Colectivos de Trabajo",
+   "semester": 5,
+   "isElective": false,
+   "groups": [
+    {
+     "number": "1",
+     "sessions": [
+      {
+       "day": "Lun",
+       "start": "18:30",
+       "end": "21:30",
+       "room": "101H"
+      }
+     ],
+     "teacher": null
+    },
+    {
+     "number": "2",
+     "sessions": [
+      {
+       "day": "Mié",
+       "start": "15:30",
+       "end": "18:30",
+       "room": "601D"
+      }
+     ],
+     "teacher": null
+    },
+    {
+     "number": "3",
+     "sessions": [
+      {
+       "day": "Mar",
+       "start": "13:30",
+       "end": "16:30",
+       "room": "109H"
+      }
+     ],
+     "teacher": null
+    },
+    {
+     "number": "4",
+     "sessions": [
+      {
+       "day": "Vie",
+       "start": "18:30",
+       "end": "21:30",
+       "room": "202H"
+      }
+     ],
+     "teacher": null
+    }
+   ],
+   "periods": [
+    5
+   ],
+   "credits": 3,
+   "prerequisites": [
+    "65125"
+   ]
+  },
+  {
+   "code": "65135",
+   "name": "Derecho Procesal Civil II",
+   "semester": 5,
+   "isElective": false,
+   "groups": [
+    {
+     "number": "1",
+     "sessions": [
+      {
+       "day": "Mar",
+       "start": "06:30",
+       "end": "08:30",
+       "room": "408H"
+      }
+     ],
+     "teacher": null
+    },
+    {
+     "number": "2",
+     "sessions": [
+      {
+       "day": "Vie",
+       "start": "18:30",
+       "end": "20:30",
+       "room": "205H"
+      }
+     ],
+     "teacher": null
+    },
+    {
+     "number": "3",
+     "sessions": [
+      {
+       "day": "Mar",
+       "start": "18:30",
+       "end": "20:30",
+       "room": "302H"
+      }
+     ],
+     "teacher": null
+    },
+    {
+     "number": "4",
+     "sessions": [
+      {
+       "day": "Jue",
+       "start": "06:30",
+       "end": "08:30",
+       "room": "314H"
+      }
+     ],
+     "teacher": null
+    }
+   ],
+   "periods": [
+    5
+   ],
+   "credits": 2,
+   "prerequisites": [
+    "65127"
+   ]
+  },
+  {
+   "code": "65136",
+   "name": "Interpretación y Argumentación Jurídica I",
+   "semester": 5,
+   "isElective": false,
+   "groups": [
+    {
+     "number": "1",
+     "sessions": [
+      {
+       "day": "Jue",
+       "start": "06:30",
+       "end": "08:30",
+       "room": "206H"
+      }
+     ],
+     "teacher": null
+    },
+    {
+     "number": "2",
+     "sessions": [
+      {
+       "day": "Mié",
+       "start": "06:30",
+       "end": "08:30",
+       "room": "203H"
+      }
+     ],
+     "teacher": null
+    },
+    {
+     "number": "3",
+     "sessions": [
+      {
+       "day": "Mié",
+       "start": "10:30",
+       "end": "12:30",
+       "room": "403H"
+      }
+     ],
+     "teacher": null
+    },
+    {
+     "number": "4",
+     "sessions": [
+      {
+       "day": "Mié",
+       "start": "18:30",
+       "end": "20:30",
+       "room": "304H"
+      }
+     ],
+     "teacher": null
+    }
+   ],
+   "periods": [
+    5
+   ],
+   "credits": 2,
+   "prerequisites": [
+    "60170"
+   ]
+  },
+  {
+   "code": "65137",
+   "name": "Derecho Penal Especial I",
+   "semester": 5,
+   "isElective": false,
+   "groups": [
+    {
+     "number": "1",
+     "sessions": [
+      {
+       "day": "Vie",
+       "start": "10:30",
+       "end": "12:30",
+       "room": "206H"
+      }
+     ],
+     "teacher": null
+    },
+    {
+     "number": "2",
+     "sessions": [
+      {
+       "day": "Jue",
+       "start": "10:30",
+       "end": "12:30",
+       "room": "210H"
+      }
+     ],
+     "teacher": null
+    },
+    {
+     "number": "3",
+     "sessions": [
+      {
+       "day": "Jue",
+       "start": "18:30",
+       "end": "20:30",
+       "room": "207D"
+      }
+     ],
+     "teacher": null
+    },
+    {
+     "number": "4",
+     "sessions": [
+      {
+       "day": "Mar",
+       "start": "18:30",
+       "end": "20:30",
+       "room": "214H"
+      }
+     ],
+     "teacher": null
+    }
+   ],
+   "periods": [
+    5
+   ],
+   "credits": 2,
+   "prerequisites": [
+    "65130"
+   ]
+  },
+  {
+   "code": "65138",
+   "name": "Contratos Civiles y Comerciales II",
+   "semester": 6,
+   "isElective": false,
+   "groups": [
+    {
+     "number": "1",
+     "sessions": [
+      {
+       "day": "Lun",
+       "start": "06:30",
+       "end": "08:30",
+       "room": "204D"
+      }
+     ],
+     "teacher": null
+    },
+    {
+     "number": "2",
+     "sessions": [
+      {
+       "day": "Lun",
+       "start": "18:30",
+       "end": "20:30",
+       "room": "103H"
+      }
+     ],
+     "teacher": null
+    },
+    {
+     "number": "3",
+     "sessions": [
+      {
+       "day": "Vie",
+       "start": "06:30",
+       "end": "08:30",
+       "room": "212H"
+      }
+     ],
+     "teacher": null
+    },
+    {
+     "number": "4",
+     "sessions": [
+      {
+       "day": "Vie",
+       "start": "08:30",
+       "end": "10:30",
+       "room": "210H"
+      }
+     ],
+     "teacher": null
+    }
+   ],
+   "periods": [
+    6
+   ],
+   "credits": 2,
+   "prerequisites": [
+    "65131"
+   ]
+  },
+  {
+   "code": "65139",
+   "name": "Derecho Penal Especial II",
+   "semester": 6,
+   "isElective": false,
+   "groups": [
+    {
+     "number": "1",
+     "sessions": [
+      {
+       "day": "Mié",
+       "start": "06:30",
+       "end": "08:30",
+       "room": "307D"
+      }
+     ],
+     "teacher": null
+    },
+    {
+     "number": "2",
+     "sessions": [
+      {
+       "day": "Mar",
+       "start": "06:30",
+       "end": "08:30",
+       "room": "606D"
+      }
+     ],
+     "teacher": null
+    },
+    {
+     "number": "3",
+     "sessions": [
+      {
+       "day": "Jue",
+       "start": "06:30",
+       "end": "08:30",
+       "room": "211H"
+      }
+     ],
+     "teacher": null
+    },
+    {
+     "number": "4",
+     "sessions": [
+      {
+       "day": "Lun",
+       "start": "06:30",
+       "end": "08:30",
+       "room": "505A"
+      }
+     ],
+     "teacher": null
+    }
+   ],
+   "periods": [
+    6
+   ],
+   "credits": 2,
+   "prerequisites": [
+    "65137"
+   ]
+  },
+  {
+   "code": "65140",
+   "name": "Sistemas Integrales de Seguridad Social",
+   "semester": 6,
+   "isElective": false,
+   "groups": [
+    {
+     "number": "1",
+     "sessions": [
+      {
+       "day": "Jue",
+       "start": "12:30",
+       "end": "15:30",
+       "room": "213H"
+      }
+     ],
+     "teacher": null
+    },
+    {
+     "number": "2",
+     "sessions": [
+      {
+       "day": "Lun",
+       "start": "12:30",
+       "end": "15:30",
+       "room": "109H"
+      }
+     ],
+     "teacher": null
+    },
+    {
+     "number": "3",
+     "sessions": [
+      {
+       "day": "Vie",
+       "start": "18:30",
+       "end": "21:30",
+       "room": "318H"
+      }
+     ],
+     "teacher": null
+    },
+    {
+     "number": "4",
+     "sessions": [
+      {
+       "day": "Jue",
+       "start": "18:30",
+       "end": "21:30",
+       "room": "109H"
+      }
+     ],
+     "teacher": null
+    }
+   ],
+   "periods": [
+    6
+   ],
+   "credits": 3,
+   "prerequisites": []
+  },
+  {
+   "code": "65141",
+   "name": "Derecho Procesal Administrativo",
+   "semester": 6,
+   "isElective": false,
+   "groups": [
+    {
+     "number": "1",
+     "sessions": [
+      {
+       "day": "Mar",
+       "start": "13:30",
+       "end": "16:30",
+       "room": "209H"
+      }
+     ],
+     "teacher": null
+    },
+    {
+     "number": "2",
+     "sessions": [
+      {
+       "day": "Vie",
+       "start": "06:30",
+       "end": "09:30",
+       "room": "306H"
+      }
+     ],
+     "teacher": null
+    },
+    {
+     "number": "3",
+     "sessions": [
+      {
+       "day": "Lun",
+       "start": "18:30",
+       "end": "21:30",
+       "room": "317H"
+      }
+     ],
+     "teacher": null
+    },
+    {
+     "number": "4",
+     "sessions": [
+      {
+       "day": "Mar",
+       "start": "09:30",
+       "end": "12:30",
+       "room": "301H"
+      }
+     ],
+     "teacher": null
+    }
+   ],
+   "periods": [
+    6
+   ],
+   "credits": 3,
+   "prerequisites": [
+    "65133"
+   ]
+  },
+  {
+   "code": "65142",
+   "name": "Interpretación y Argumentación II",
+   "semester": 6,
+   "isElective": false,
+   "groups": [
+    {
+     "number": "1",
+     "sessions": [
+      {
+       "day": "Lun",
+       "start": "08:30",
+       "end": "10:30",
+       "room": "214H"
+      }
+     ],
+     "teacher": null
+    },
+    {
+     "number": "2",
+     "sessions": [
+      {
+       "day": "Jue",
+       "start": "10:30",
+       "end": "12:30",
+       "room": "202H"
+      }
+     ],
+     "teacher": null
+    },
+    {
+     "number": "3",
+     "sessions": [
+      {
+       "day": "Jue",
+       "start": "08:30",
+       "end": "10:30",
+       "room": "210H"
+      }
+     ],
+     "teacher": null
+    },
+    {
+     "number": "4",
+     "sessions": [
+      {
+       "day": "Lun",
+       "start": "18:30",
+       "end": "20:30",
+       "room": "305H"
+      }
+     ],
+     "teacher": null
+    }
+   ],
+   "periods": [
+    6
+   ],
+   "credits": 2,
+   "prerequisites": [
+    "65136"
+   ]
+  },
+  {
+   "code": "65143",
+   "name": "Derecho Procesal Penal",
+   "semester": 6,
+   "isElective": false,
+   "groups": [
+    {
+     "number": "1",
+     "sessions": [
+      {
+       "day": "Vie",
+       "start": "08:30",
+       "end": "10:30",
+       "room": "209H"
+      }
+     ],
+     "teacher": null
+    },
+    {
+     "number": "2",
+     "sessions": [
+      {
+       "day": "Jue",
+       "start": "08:30",
+       "end": "10:30",
+       "room": "206H"
+      }
+     ],
+     "teacher": null
+    },
+    {
+     "number": "3",
+     "sessions": [
+      {
+       "day": "Vie",
+       "start": "08:30",
+       "end": "10:30",
+       "room": "204H"
+      }
+     ],
+     "teacher": null
+    },
+    {
+     "number": "4",
+     "sessions": [
+      {
+       "day": "Mar",
+       "start": "06:30",
+       "end": "08:30",
+       "room": "310H"
+      }
+     ],
+     "teacher": null
+    }
+   ],
+   "periods": [
+    6
+   ],
+   "credits": 2,
+   "prerequisites": []
+  },
+  {
+   "code": "65144",
+   "name": "Resolución de Conflictos de Trabajo y Seguridad Social",
+   "semester": 6,
+   "isElective": false,
+   "groups": [
+    {
+     "number": "1",
+     "sessions": [
+      {
+       "day": "Vie",
+       "start": "12:30",
+       "end": "14:30",
+       "room": "210H"
+      }
+     ],
+     "teacher": null
+    },
+    {
+     "number": "2",
+     "sessions": [
+      {
+       "day": "Mié",
+       "start": "16:30",
+       "end": "18:30",
+       "room": "109H"
+      }
+     ],
+     "teacher": null
+    },
+    {
+     "number": "3",
+     "sessions": [
+      {
+       "day": "Mié",
+       "start": "18:30",
+       "end": "20:30",
+       "room": "212H"
+      }
+     ],
+     "teacher": null
+    },
+    {
+     "number": "4",
+     "sessions": [
+      {
+       "day": "Vie",
+       "start": "18:30",
+       "end": "20:30",
+       "room": "313H"
+      }
+     ],
+     "teacher": null
+    }
+   ],
+   "periods": [
+    6
+   ],
+   "credits": 2,
+   "prerequisites": [
+    "65125"
+   ]
+  },
+  {
+   "code": "65145",
+   "name": "Derecho Administrativo Especial (Administrativo Laboral y Disciplinario)",
+   "semester": 6,
+   "isElective": false,
+   "groups": [
+    {
+     "number": "1",
+     "sessions": [
+      {
+       "day": "Mar",
+       "start": "09:30",
+       "end": "12:30",
+       "room": "213H"
+      }
+     ],
+     "teacher": null
+    },
+    {
+     "number": "2",
+     "sessions": [
+      {
+       "day": "Mié",
+       "start": "06:30",
+       "end": "09:30",
+       "room": "607D"
+      }
+     ],
+     "teacher": null
+    },
+    {
+     "number": "3",
+     "sessions": [
+      {
+       "day": "Vie",
+       "start": "13:30",
+       "end": "16:30",
+       "room": "213H"
+      }
+     ],
+     "teacher": null
+    },
+    {
+     "number": "4",
+     "sessions": [
+      {
+       "day": "Mar",
+       "start": "18:30",
+       "end": "21:30",
+       "room": "209H"
+      }
+     ],
+     "teacher": null
+    }
+   ],
+   "periods": [
+    6
+   ],
+   "credits": 2,
+   "prerequisites": [
+    "65133"
+   ]
+  },
+  {
+   "code": "65146",
+   "name": "Derecho Marítimo y Portuario",
+   "semester": 7,
+   "isElective": false,
+   "groups": [
+    {
+     "number": "1",
+     "sessions": [
+      {
+       "day": "Mar",
+       "start": "09:30",
+       "end": "12:30",
+       "room": "306D"
+      }
+     ],
+     "teacher": null
+    },
+    {
+     "number": "2",
+     "sessions": [
+      {
+       "day": "Mar",
+       "start": "15:30",
+       "end": "18:30",
+       "room": "303H"
+      }
+     ],
+     "teacher": null
+    },
+    {
+     "number": "3",
+     "sessions": [
+      {
+       "day": "Vie",
+       "start": "18:30",
+       "end": "21:30",
+       "room": "306H"
+      }
+     ],
+     "teacher": null
+    },
+    {
+     "number": "4",
+     "sessions": [
+      {
+       "day": "Lun",
+       "start": "09:30",
+       "end": "12:30",
+       "room": "109H"
+      }
+     ],
+     "teacher": null
+    }
+   ],
+   "periods": [
+    7
+   ],
+   "credits": 3,
+   "prerequisites": [
+    "65138"
+   ]
+  },
+  {
+   "code": "65147",
+   "name": "Consultorio Jurídico y Conciliación I",
+   "semester": 7,
+   "isElective": false,
+   "groups": [
+    {
+     "number": "1",
+     "sessions": [],
+     "teacher": null
+    },
+    {
+     "number": "2",
+     "sessions": [],
+     "teacher": null
+    },
+    {
+     "number": "3",
+     "sessions": [],
+     "teacher": null
+    },
+    {
+     "number": "4",
+     "sessions": [],
+     "teacher": null
+    },
+    {
+     "number": "5",
+     "sessions": [],
+     "teacher": null
+    },
+    {
+     "number": "6",
+     "sessions": [],
+     "teacher": null
+    },
+    {
+     "number": "7",
+     "sessions": [],
+     "teacher": null
+    },
+    {
+     "number": "8",
+     "sessions": [],
+     "teacher": null
+    },
+    {
+     "number": "9",
+     "sessions": [],
+     "teacher": null
+    }
+   ],
+   "periods": [
+    7
+   ],
+   "credits": 2,
+   "prerequisites": [
+    "65135",
+    "65143",
+    "65141",
+    "65139"
+   ]
+  },
+  {
+   "code": "65148",
+   "name": "Derecho Internacional",
+   "semester": 7,
+   "isElective": false,
+   "groups": [
+    {
+     "number": "1",
+     "sessions": [
+      {
+       "day": "Mié",
+       "start": "18:30",
+       "end": "21:30",
+       "room": "305D"
+      }
+     ],
+     "teacher": null
+    },
+    {
+     "number": "2",
+     "sessions": [
+      {
+       "day": "Mar",
+       "start": "06:30",
+       "end": "09:30",
+       "room": "213H"
+      }
+     ],
+     "teacher": null
+    },
+    {
+     "number": "3",
+     "sessions": [
+      {
+       "day": "Lun",
+       "start": "18:30",
+       "end": "21:30",
+       "room": "109H"
+      }
+     ],
+     "teacher": null
+    },
+    {
+     "number": "4",
+     "sessions": [
+      {
+       "day": "Mar",
+       "start": "12:30",
+       "end": "15:30",
+       "room": "602D"
+      }
+     ],
+     "teacher": null
+    }
+   ],
+   "periods": [
+    7
+   ],
+   "credits": 3,
+   "prerequisites": [
+    "65132"
+   ]
+  },
+  {
+   "code": "65149",
+   "name": "Derecho Ambiental",
+   "semester": 7,
+   "isElective": false,
+   "groups": [
+    {
+     "number": "1",
+     "sessions": [
+      {
+       "day": "Lun",
+       "start": "10:30",
+       "end": "12:30",
+       "room": "310H"
+      }
+     ],
+     "teacher": null
+    },
+    {
+     "number": "2",
+     "sessions": [
+      {
+       "day": "Jue",
+       "start": "08:30",
+       "end": "10:30",
+       "room": "204H"
+      }
+     ],
+     "teacher": null
+    },
+    {
+     "number": "3",
+     "sessions": [
+      {
+       "day": "Jue",
+       "start": "06:30",
+       "end": "08:30",
+       "room": "317H"
+      }
+     ],
+     "teacher": null
+    },
+    {
+     "number": "4",
+     "sessions": [
+      {
+       "day": "Vie",
+       "start": "16:30",
+       "end": "18:30",
+       "room": "210H"
+      }
+     ],
+     "teacher": null
+    }
+   ],
+   "periods": [
+    7
+   ],
+   "credits": 2,
+   "prerequisites": []
+  },
+  {
+   "code": "65150",
+   "name": "Derecho Comercial Títulos Valores",
+   "semester": 7,
+   "isElective": false,
+   "groups": [
+    {
+     "number": "1",
+     "sessions": [
+      {
+       "day": "Vie",
+       "start": "06:30",
+       "end": "08:30",
+       "room": "209H"
+      }
+     ],
+     "teacher": null
+    },
+    {
+     "number": "2",
+     "sessions": [
+      {
+       "day": "Jue",
+       "start": "06:30",
+       "end": "08:30",
+       "room": "109H"
+      }
+     ],
+     "teacher": null
+    },
+    {
+     "number": "3",
+     "sessions": [
+      {
+       "day": "Mié",
+       "start": "06:30",
+       "end": "08:30",
+       "room": "314H"
+      }
+     ],
+     "teacher": null
+    },
+    {
+     "number": "4",
+     "sessions": [
+      {
+       "day": "Mar",
+       "start": "18:30",
+       "end": "20:30",
+       "room": "204H"
+      }
+     ],
+     "teacher": null
+    }
+   ],
+   "periods": [
+    7
+   ],
+   "credits": 2,
+   "prerequisites": [
+    "65132"
+   ]
+  },
+  {
+   "code": "65151",
+   "name": "Teoría de la Prueba",
+   "semester": 7,
+   "isElective": false,
+   "groups": [
+    {
+     "number": "1",
+     "sessions": [
+      {
+       "day": "Mié",
+       "start": "06:30",
+       "end": "08:30",
+       "room": "214H"
+      }
+     ],
+     "teacher": null
+    },
+    {
+     "number": "2",
+     "sessions": [
+      {
+       "day": "Vie",
+       "start": "06:30",
+       "end": "08:30",
+       "room": "203H"
+      }
+     ],
+     "teacher": null
+    },
+    {
+     "number": "3",
+     "sessions": [
+      {
+       "day": "Jue",
+       "start": "18:30",
+       "end": "20:30",
+       "room": "202H"
+      }
+     ],
+     "teacher": null
+    },
+    {
+     "number": "4",
+     "sessions": [
+      {
+       "day": "Lun",
+       "start": "18:30",
+       "end": "20:30",
+       "room": "217H"
+      }
+     ],
+     "teacher": null
+    }
+   ],
+   "periods": [
+    7
+   ],
+   "credits": 2,
+   "prerequisites": [
+    "65135",
+    "65143",
+    "65141",
+    "65139"
+   ]
+  },
+  {
+   "code": "65152",
+   "name": "Derechos Humanos y Derecho Internacional Humanitario",
+   "semester": 7,
+   "isElective": false,
+   "groups": [
+    {
+     "number": "1",
+     "sessions": [
+      {
+       "day": "Vie",
+       "start": "08:30",
+       "end": "10:30",
+       "room": "202H"
+      }
+     ],
+     "teacher": null
+    },
+    {
+     "number": "2",
+     "sessions": [
+      {
+       "day": "Mié",
+       "start": "06:30",
+       "end": "08:30",
+       "room": "304H"
+      }
+     ],
+     "teacher": null
+    },
+    {
+     "number": "3",
+     "sessions": [
+      {
+       "day": "Mié",
+       "start": "18:30",
+       "end": "20:30",
+       "room": "305H"
+      }
+     ],
+     "teacher": null
+    },
+    {
+     "number": "4",
+     "sessions": [
+      {
+       "day": "Lun",
+       "start": "06:30",
+       "end": "08:30",
+       "room": "204H"
+      }
+     ],
+     "teacher": null
+    }
+   ],
+   "periods": [
+    7
+   ],
+   "credits": 2,
+   "prerequisites": []
+  },
+  {
+   "code": "60172",
+   "name": "Filosofía del Derecho",
+   "semester": 8,
+   "isElective": false,
+   "groups": [
+    {
+     "number": "1",
+     "sessions": [
+      {
+       "day": "Lun",
+       "start": "13:30",
+       "end": "16:30",
+       "room": "103H"
+      }
+     ],
+     "teacher": null
+    },
+    {
+     "number": "2",
+     "sessions": [
+      {
+       "day": "Lun",
+       "start": "06:30",
+       "end": "09:30",
+       "room": "109H"
+      }
+     ],
+     "teacher": null
+    },
+    {
+     "number": "3",
+     "sessions": [
+      {
+       "day": "Jue",
+       "start": "08:30",
+       "end": "11:30",
+       "room": "109H"
+      }
+     ],
+     "teacher": null
+    },
+    {
+     "number": "4",
+     "sessions": [
+      {
+       "day": "Vie",
+       "start": "09:30",
+       "end": "12:30",
+       "room": "317H"
+      }
+     ],
+     "teacher": null
+    }
+   ],
+   "periods": [
+    8
+   ],
+   "credits": 3,
+   "prerequisites": [
+    "65142"
+   ]
+  },
+  {
+   "code": "65153",
+   "name": "Derecho Civil Sucesiones",
+   "semester": 8,
+   "isElective": false,
+   "groups": [
+    {
+     "number": "1",
+     "sessions": [
+      {
+       "day": "Mar",
+       "start": "06:30",
+       "end": "09:30",
+       "room": "101H"
+      }
+     ],
+     "teacher": null
+    },
+    {
+     "number": "2",
+     "sessions": [
+      {
+       "day": "Mar",
+       "start": "09:30",
+       "end": "12:30",
+       "room": "109H"
+      }
+     ],
+     "teacher": null
+    },
+    {
+     "number": "3",
+     "sessions": [
+      {
+       "day": "Jue",
+       "start": "18:30",
+       "end": "21:30",
+       "room": "201G"
+      }
+     ],
+     "teacher": null
+    },
+    {
+     "number": "4",
+     "sessions": [
+      {
+       "day": "Vie",
+       "start": "18:30",
+       "end": "21:30",
+       "room": "302H"
+      }
+     ],
+     "teacher": null
+    }
+   ],
+   "periods": [
+    8
+   ],
+   "credits": 3,
+   "prerequisites": [
+    "65128"
+   ]
+  },
+  {
+   "code": "65154",
+   "name": "Derecho Tributario",
+   "semester": 8,
+   "isElective": false,
+   "groups": [
+    {
+     "number": "1",
+     "sessions": [
+      {
+       "day": "Mié",
+       "start": "10:30",
+       "end": "12:30",
+       "room": "202H"
+      }
+     ],
+     "teacher": null
+    },
+    {
+     "number": "2",
+     "sessions": [
+      {
+       "day": "Mar",
+       "start": "06:30",
+       "end": "08:30",
+       "room": "207D"
+      }
+     ],
+     "teacher": null
+    },
+    {
+     "number": "3",
+     "sessions": [
+      {
+       "day": "Lun",
+       "start": "06:30",
+       "end": "08:30",
+       "room": "104H"
+      }
+     ],
+     "teacher": null
+    },
+    {
+     "number": "4",
+     "sessions": [
+      {
+       "day": "Mié",
+       "start": "10:30",
+       "end": "12:30",
+       "room": "214H"
+      }
+     ],
+     "teacher": null
+    }
+   ],
+   "periods": [
+    8
+   ],
+   "credits": 2,
+   "prerequisites": [
+    "65133"
+   ]
+  },
+  {
+   "code": "65155",
+   "name": "Consultorio Jurídico y Conciliación II",
+   "semester": 8,
+   "isElective": false,
+   "groups": [
+    {
+     "number": "1",
+     "sessions": [],
+     "teacher": null
+    },
+    {
+     "number": "2",
+     "sessions": [],
+     "teacher": null
+    },
+    {
+     "number": "3",
+     "sessions": [],
+     "teacher": null
+    },
+    {
+     "number": "4",
+     "sessions": [],
+     "teacher": null
+    },
+    {
+     "number": "5",
+     "sessions": [],
+     "teacher": null
+    },
+    {
+     "number": "6",
+     "sessions": [],
+     "teacher": null
+    },
+    {
+     "number": "7",
+     "sessions": [],
+     "teacher": null
+    },
+    {
+     "number": "8",
+     "sessions": [],
+     "teacher": null
+    },
+    {
+     "number": "9",
+     "sessions": [],
+     "teacher": null
+    }
+   ],
+   "periods": [
+    8
+   ],
+   "credits": 2,
+   "prerequisites": [
+    "65147"
+   ]
+  },
+  {
+   "code": "65156",
+   "name": "Contratación Internacional",
+   "semester": 8,
+   "isElective": false,
+   "groups": [
+    {
+     "number": "1",
+     "sessions": [
+      {
+       "day": "Lun",
+       "start": "06:30",
+       "end": "08:30",
+       "room": "402H"
+      }
+     ],
+     "teacher": null
+    },
+    {
+     "number": "2",
+     "sessions": [
+      {
+       "day": "Mié",
+       "start": "10:30",
+       "end": "12:30",
+       "room": "109H"
+      }
+     ],
+     "teacher": null
+    },
+    {
+     "number": "3",
+     "sessions": [
+      {
+       "day": "Mié",
+       "start": "06:30",
+       "end": "08:30",
+       "room": "109H"
+      }
+     ],
+     "teacher": null
+    },
+    {
+     "number": "4",
+     "sessions": [
+      {
+       "day": "Jue",
+       "start": "18:30",
+       "end": "20:30",
+       "room": "310H"
+      }
+     ],
+     "teacher": null
+    }
+   ],
+   "periods": [
+    8
+   ],
+   "credits": 2,
+   "prerequisites": []
+  },
+  {
+   "code": "65157",
+   "name": "Regímenes de la Administración Pública: Servicios Públicos",
+   "semester": 8,
+   "isElective": false,
+   "groups": [
+    {
+     "number": "1",
+     "sessions": [
+      {
+       "day": "Mié",
+       "start": "08:30",
+       "end": "10:30",
+       "room": "301H"
+      }
+     ],
+     "teacher": null
+    },
+    {
+     "number": "2",
+     "sessions": [
+      {
+       "day": "Mié",
+       "start": "12:30",
+       "end": "14:30",
+       "room": "211H"
+      }
+     ],
+     "teacher": null
+    },
+    {
+     "number": "3",
+     "sessions": [
+      {
+       "day": "Mar",
+       "start": "18:30",
+       "end": "20:30",
+       "room": "310H"
+      }
+     ],
+     "teacher": null
+    },
+    {
+     "number": "4",
+     "sessions": [
+      {
+       "day": "Jue",
+       "start": "16:30",
+       "end": "18:30",
+       "room": "203H"
+      }
+     ],
+     "teacher": null
+    }
+   ],
+   "periods": [
+    8
+   ],
+   "credits": 2,
+   "prerequisites": []
+  },
+  {
+   "code": "65158",
+   "name": "Criminología",
+   "semester": 8,
+   "isElective": false,
+   "groups": [
+    {
+     "number": "1",
+     "sessions": [
+      {
+       "day": "Lun",
+       "start": "08:30",
+       "end": "10:30",
+       "room": "309H"
+      }
+     ],
+     "teacher": null
+    },
+    {
+     "number": "2",
+     "sessions": [
+      {
+       "day": "Lun",
+       "start": "10:30",
+       "end": "12:30",
+       "room": "205H"
+      }
+     ],
+     "teacher": null
+    },
+    {
+     "number": "3",
+     "sessions": [
+      {
+       "day": "Mié",
+       "start": "18:30",
+       "end": "20:30",
+       "room": "310H"
+      }
+     ],
+     "teacher": null
+    },
+    {
+     "number": "4",
+     "sessions": [
+      {
+       "day": "Mar",
+       "start": "14:30",
+       "end": "16:30",
+       "room": "204H"
+      }
+     ],
+     "teacher": null
+    }
+   ],
+   "periods": [
+    8
+   ],
+   "credits": 2,
+   "prerequisites": [
+    "65139"
+   ]
+  },
+  {
+   "code": "65159",
+   "name": "Deontología Jurídica y Responsabilidad Profesional",
+   "semester": 8,
+   "isElective": false,
+   "groups": [
+    {
+     "number": "1",
+     "sessions": [
+      {
+       "day": "Mié",
+       "start": "06:30",
+       "end": "08:30",
+       "room": "218H"
+      }
+     ],
+     "teacher": null
+    },
+    {
+     "number": "2",
+     "sessions": [
+      {
+       "day": "Vie",
+       "start": "06:30",
+       "end": "08:30",
+       "room": "311H"
+      }
+     ],
+     "teacher": null
+    },
+    {
+     "number": "3",
+     "sessions": [
+      {
+       "day": "Mar",
+       "start": "06:30",
+       "end": "08:30",
+       "room": "314H"
+      }
+     ],
+     "teacher": null
+    },
+    {
+     "number": "4",
+     "sessions": [
+      {
+       "day": "Jue",
+       "start": "12:30",
+       "end": "14:30",
+       "room": "209H"
+      }
+     ],
+     "teacher": null
+    }
+   ],
+   "periods": [
+    8
+   ],
+   "credits": 2,
+   "prerequisites": [
+    "60171"
+   ]
+  },
+  {
+   "code": "65160",
+   "name": "Consultorio Jurídico y Conciliación III",
+   "semester": 9,
+   "isElective": false,
+   "groups": [
+    {
+     "number": "1",
+     "sessions": [],
+     "teacher": null
+    },
+    {
+     "number": "2",
+     "sessions": [],
+     "teacher": null
+    },
+    {
+     "number": "3",
+     "sessions": [],
+     "teacher": null
+    },
+    {
+     "number": "4",
+     "sessions": [],
+     "teacher": null
+    },
+    {
+     "number": "5",
+     "sessions": [],
+     "teacher": null
+    },
+    {
+     "number": "6",
+     "sessions": [],
+     "teacher": null
+    },
+    {
+     "number": "7",
+     "sessions": [],
+     "teacher": null
+    },
+    {
+     "number": "8",
+     "sessions": [],
+     "teacher": null
+    },
+    {
+     "number": "9",
+     "sessions": [],
+     "teacher": null
+    }
+   ],
+   "periods": [
+    9
+   ],
+   "credits": 2,
+   "prerequisites": [
+    "65155"
+   ]
+  },
+  {
+   "code": "65161",
+   "name": "Seminario de Investigación I",
+   "semester": 9,
+   "isElective": false,
+   "groups": [
+    {
+     "number": "1",
+     "sessions": [
+      {
+       "day": "Vie",
+       "start": "06:30",
+       "end": "08:30",
+       "room": "204H"
+      }
+     ],
+     "teacher": null
+    },
+    {
+     "number": "2",
+     "sessions": [
+      {
+       "day": "Mié",
+       "start": "08:30",
+       "end": "10:30",
+       "room": "109H"
+      }
+     ],
+     "teacher": null
+    },
+    {
+     "number": "3",
+     "sessions": [
+      {
+       "day": "Mar",
+       "start": "18:30",
+       "end": "20:30",
+       "room": "219H"
+      }
+     ],
+     "teacher": null
+    },
+    {
+     "number": "4",
+     "sessions": [
+      {
+       "day": "Mar",
+       "start": "06:30",
+       "end": "08:30",
+       "room": "311H"
+      }
+     ],
+     "teacher": null
+    }
+   ],
+   "periods": [
+    9
+   ],
+   "credits": 2,
+   "prerequisites": []
+  },
+  {
+   "code": "65660",
+   "name": "Practica y Clinica: Derecho Penal",
+   "semester": 9,
+   "isElective": true,
+   "groups": [
+    {
+     "number": "1",
+     "sessions": [
+      {
+       "day": "Jue",
+       "start": "09:30",
+       "end": "12:30",
+       "room": "304D"
+      }
+     ],
+     "teacher": null
+    }
+   ],
+   "periods": [
+    9
+   ],
+   "electiveCategories": [
+    "Electiva de Profundizacion (Practica y Clinica)"
+   ]
+  },
+  {
+   "code": "65661",
+   "name": "Practica y Clinica: Derecho Publico",
+   "semester": 9,
+   "isElective": true,
+   "groups": [
+    {
+     "number": "1",
+     "sessions": [
+      {
+       "day": "Lun",
+       "start": "18:30",
+       "end": "21:30",
+       "room": "306H"
+      }
+     ],
+     "teacher": null
+    }
+   ],
+   "periods": [
+    9
+   ],
+   "electiveCategories": [
+    "Electiva de Profundizacion (Practica y Clinica)"
+   ]
+  },
+  {
+   "code": "65662",
+   "name": "Practica y Clinica: Derecho Privado",
+   "semester": 9,
+   "isElective": true,
+   "groups": [
+    {
+     "number": "1",
+     "sessions": [
+      {
+       "day": "Mar",
+       "start": "06:30",
+       "end": "09:30",
+       "room": "109H"
+      }
+     ],
+     "teacher": null
+    }
+   ],
+   "periods": [
+    9
+   ],
+   "electiveCategories": [
+    "Electiva de Profundizacion (Practica y Clinica)"
+   ]
+  },
+  {
+   "code": "65663",
+   "name": "Practica y Clinica: Derecho Laboral",
+   "semester": 9,
+   "isElective": true,
+   "groups": [
+    {
+     "number": "1",
+     "sessions": [
+      {
+       "day": "Vie",
+       "start": "09:30",
+       "end": "12:30",
+       "room": "312H"
+      }
+     ],
+     "teacher": null
+    }
+   ],
+   "periods": [
+    9
+   ],
+   "electiveCategories": [
+    "Electiva de Profundizacion (Practica y Clinica)"
+   ]
+  },
+  {
+   "code": "65667",
+   "name": "Laboral: Proteccion Social",
+   "semester": 9,
+   "isElective": true,
+   "groups": [
+    {
+     "number": "1",
+     "sessions": [
+      {
+       "day": "Mar",
+       "start": "06:30",
+       "end": "09:30",
+       "room": "204H"
+      }
+     ],
+     "teacher": null
+    }
+   ],
+   "periods": [
+    9
+   ],
+   "electiveCategories": [
+    "Electiva de Profundizacion (Ejercicio Autonomo I)"
+   ]
+  },
+  {
+   "code": "65668",
+   "name": "Privado: Propiedad Horizontal",
+   "semester": 9,
+   "isElective": true,
+   "groups": [
+    {
+     "number": "1",
+     "sessions": [
+      {
+       "day": "Vie",
+       "start": "18:30",
+       "end": "21:30",
+       "room": "219H"
+      }
+     ],
+     "teacher": null
+    }
+   ],
+   "periods": [
+    9
+   ],
+   "electiveCategories": [
+    "Electiva de Profundizacion (Ejercicio Autonomo I)"
+   ]
+  },
+  {
+   "code": "65669",
+   "name": "Publico: Derecho de Transito y Transporte",
+   "semester": 9,
+   "isElective": true,
+   "groups": [
+    {
+     "number": "1",
+     "sessions": [
+      {
+       "day": "Mar",
+       "start": "10:30",
+       "end": "13:30",
+       "room": "403H"
+      }
+     ],
+     "teacher": null
+    }
+   ],
+   "periods": [
+    9
+   ],
+   "electiveCategories": [
+    "Electiva de Profundizacion (Ejercicio Autonomo I)"
+   ]
+  },
+  {
+   "code": "65680",
+   "name": "Penal: Sistema Acusatorio y Tecnicas de Juicio Oral",
+   "semester": 9,
+   "isElective": true,
+   "groups": [
+    {
+     "number": "1",
+     "sessions": [
+      {
+       "day": "Jue",
+       "start": "10:30",
+       "end": "13:30",
+       "room": "112H"
+      }
+     ],
+     "teacher": null
+    }
+   ],
+   "periods": [
+    9
+   ],
+   "electiveCategories": [
+    "Electiva de Profundizacion (Ejercicio Autonomo I)"
+   ]
+  },
+  {
+   "code": "65681",
+   "name": "Argumentacion en la Decision Judicial",
+   "semester": 9,
+   "isElective": true,
+   "groups": [
+    {
+     "number": "1",
+     "sessions": [
+      {
+       "day": "Lun",
+       "start": "06:30",
+       "end": "08:30",
+       "room": "219H"
+      }
+     ],
+     "teacher": null
+    }
+   ],
+   "periods": [
+    9
+   ],
+   "electiveCategories": [
+    "Electiva de Profundizacion (Gestion Judicial I)"
+   ]
+  },
+  {
+   "code": "65682",
+   "name": "Interpretacion Constitucional y Control de Convencionalidad",
+   "semester": 9,
+   "isElective": true,
+   "groups": [
+    {
+     "number": "1",
+     "sessions": [
+      {
+       "day": "Jue",
+       "start": "06:30",
+       "end": "08:30",
+       "room": "318H"
+      }
+     ],
+     "teacher": null
+    }
+   ],
+   "periods": [
+    9
+   ],
+   "electiveCategories": [
+    "Electiva de Profundizacion (Gestion Judicial I)"
+   ]
+  },
+  {
+   "code": "65683",
+   "name": "Gestion de la Administracion de la Justicia y Etica Judicial",
+   "semester": 9,
+   "isElective": true,
+   "groups": [
+    {
+     "number": "1",
+     "sessions": [
+      {
+       "day": "Jue",
+       "start": "10:30",
+       "end": "12:30",
+       "room": "218H"
+      }
+     ],
+     "teacher": null
+    }
+   ],
+   "periods": [
+    9
+   ],
+   "electiveCategories": [
+    "Electiva de Profundizacion (Gestion Judicial I)"
+   ]
+  },
+  {
+   "code": "65684",
+   "name": "Derecho de la Gestion y Administracion Publica",
+   "semester": 9,
+   "isElective": true,
+   "groups": [
+    {
+     "number": "1",
+     "sessions": [
+      {
+       "day": "Jue",
+       "start": "10:30",
+       "end": "12:30",
+       "room": "217H"
+      }
+     ],
+     "teacher": null
+    }
+   ],
+   "periods": [
+    9
+   ],
+   "electiveCategories": [
+    "Electiva de Profundizacion (Gestion Publica I)"
+   ]
+  },
+  {
+   "code": "65685",
+   "name": "Legislacion de la Planeacion y del Desarrollo",
+   "semester": 9,
+   "isElective": true,
+   "groups": [
+    {
+     "number": "1",
+     "sessions": [
+      {
+       "day": "Jue",
+       "start": "12:30",
+       "end": "14:30",
+       "room": "202G"
+      }
+     ],
+     "teacher": null
+    }
+   ],
+   "periods": [
+    9
+   ],
+   "electiveCategories": [
+    "Electiva de Profundizacion (Gestion Publica I)"
+   ]
+  },
+  {
+   "code": "65686",
+   "name": "Teorias del Poder y Toma de Decisiones Politicas y Judiciales",
+   "semester": 9,
+   "isElective": true,
+   "groups": [
+    {
+     "number": "1",
+     "sessions": [
+      {
+       "day": "Vie",
+       "start": "10:30",
+       "end": "12:30",
+       "room": "218H"
+      }
+     ],
+     "teacher": null
+    }
+   ],
+   "periods": [
+    9
+   ],
+   "electiveCategories": [
+    "Electiva de Profundizacion (Gestion Publica I)"
+   ]
+  },
+  {
+   "code": "65687",
+   "name": "Historia del Derecho",
+   "semester": 9,
+   "isElective": true,
+   "groups": [
+    {
+     "number": "1",
+     "sessions": [
+      {
+       "day": "Lun",
+       "start": "08:30",
+       "end": "10:30",
+       "room": "203H"
+      }
+     ],
+     "teacher": null
+    },
+    {
+     "number": "2",
+     "sessions": [
+      {
+       "day": "Jue",
+       "start": "18:30",
+       "end": "20:30",
+       "room": "218H"
+      }
+     ],
+     "teacher": null
+    }
+   ],
+   "periods": [
+    9
+   ],
+   "electiveCategories": [
+    "Electiva de Profundizacion (Historia del Derecho)"
+   ]
+  },
+  {
+   "code": "65688",
+   "name": "Sistemas Juridicos Contemporaneos",
+   "semester": 9,
+   "isElective": true,
+   "groups": [
+    {
+     "number": "1",
+     "sessions": [
+      {
+       "day": "Jue",
+       "start": "06:30",
+       "end": "08:30",
+       "room": "201H"
+      }
+     ],
+     "teacher": null
+    }
+   ],
+   "periods": [
+    9
+   ],
+   "electiveCategories": [
+    "Electiva de Profundizacion (Historia del Derecho)"
+   ]
+  },
+  {
+   "code": "65162",
+   "name": "Consultorio Jurídico y Conciliación IV",
+   "semester": 10,
+   "isElective": false,
+   "groups": [
+    {
+     "number": "1",
+     "sessions": [],
+     "teacher": null
+    },
+    {
+     "number": "2",
+     "sessions": [],
+     "teacher": null
+    },
+    {
+     "number": "3",
+     "sessions": [],
+     "teacher": null
+    },
+    {
+     "number": "4",
+     "sessions": [],
+     "teacher": null
+    },
+    {
+     "number": "5",
+     "sessions": [],
+     "teacher": null
+    },
+    {
+     "number": "6",
+     "sessions": [],
+     "teacher": null
+    },
+    {
+     "number": "7",
+     "sessions": [],
+     "teacher": null
+    },
+    {
+     "number": "8",
+     "sessions": [],
+     "teacher": null
+    },
+    {
+     "number": "9",
+     "sessions": [],
+     "teacher": null
+    }
+   ],
+   "periods": [
+    10
+   ],
+   "credits": 2,
+   "prerequisites": []
+  },
+  {
+   "code": "65163",
+   "name": "Seminario de Investigación II",
+   "semester": 10,
+   "isElective": false,
+   "groups": [
+    {
+     "number": "1",
+     "sessions": [
+      {
+       "day": "Vie",
+       "start": "06:30",
+       "end": "08:30",
+       "room": "214H"
+      }
+     ],
+     "teacher": null
+    },
+    {
+     "number": "2",
+     "sessions": [
+      {
+       "day": "Jue",
+       "start": "08:30",
+       "end": "10:30",
+       "room": "315H"
+      }
+     ],
+     "teacher": null
+    },
+    {
+     "number": "3",
+     "sessions": [
+      {
+       "day": "Jue",
+       "start": "06:30",
+       "end": "08:30",
+       "room": "402H"
+      }
+     ],
+     "teacher": null
+    },
+    {
+     "number": "4",
+     "sessions": [
+      {
+       "day": "Mar",
+       "start": "06:30",
+       "end": "08:30",
+       "room": "507D"
+      }
+     ],
+     "teacher": null
+    }
+   ],
+   "periods": [
+    10
+   ],
+   "credits": 2,
+   "prerequisites": []
+  },
+  {
+   "code": "65692",
+   "name": "Publico: Sistemas Electorales",
+   "semester": 10,
+   "isElective": true,
+   "groups": [
+    {
+     "number": "1",
+     "sessions": [
+      {
+       "day": "Jue",
+       "start": "12:30",
+       "end": "14:30",
+       "room": "202H"
+      }
+     ],
+     "teacher": null
+    }
+   ],
+   "periods": [
+    10
+   ],
+   "electiveCategories": [
+    "Electiva de Profundizacion (Ejercicio Autonomo II)"
+   ]
+  },
+  {
+   "code": "65693",
+   "name": "Penal: Penologia",
+   "semester": 10,
+   "isElective": true,
+   "groups": [
+    {
+     "number": "1",
+     "sessions": [
+      {
+       "day": "Mié",
+       "start": "06:30",
+       "end": "08:30",
+       "room": "319H"
+      }
+     ],
+     "teacher": null
+    }
+   ],
+   "periods": [
+    10
+   ],
+   "electiveCategories": [
+    "Electiva de Profundizacion (Ejercicio Autonomo II)"
+   ]
+  },
+  {
+   "code": "65694",
+   "name": "Privado: Consumer Rights",
+   "semester": 10,
+   "isElective": true,
+   "groups": [
+    {
+     "number": "1",
+     "sessions": [
+      {
+       "day": "Mié",
+       "start": "14:30",
+       "end": "16:30",
+       "room": "210H"
+      }
+     ],
+     "teacher": null
+    }
+   ],
+   "periods": [
+    10
+   ],
+   "electiveCategories": [
+    "Electiva de Profundizacion (Ejercicio Autonomo II)"
+   ]
+  },
+  {
+   "code": "65695",
+   "name": "Laboral: Modelos de Seguridad Social",
+   "semester": 10,
+   "isElective": true,
+   "groups": [
+    {
+     "number": "1",
+     "sessions": [
+      {
+       "day": "Mar",
+       "start": "18:30",
+       "end": "20:30",
+       "room": "305H"
+      }
+     ],
+     "teacher": null
+    }
+   ],
+   "periods": [
+    10
+   ],
+   "electiveCategories": [
+    "Electiva de Profundizacion (Ejercicio Autonomo II)"
+   ]
+  },
+  {
+   "code": "65696",
+   "name": "Gestion de Conflictos y Transformacion Digital del Sistema Judicial",
+   "semester": 10,
+   "isElective": true,
+   "groups": [
+    {
+     "number": "1",
+     "sessions": [
+      {
+       "day": "Mié",
+       "start": "18:30",
+       "end": "20:30",
+       "room": "203H"
+      }
+     ],
+     "teacher": null
+    }
+   ],
+   "periods": [
+    10
+   ],
+   "electiveCategories": [
+    "Electiva de Profundizacion (Gestion Judicial II)"
+   ]
+  },
+  {
+   "code": "65697",
+   "name": "Estructura de la Decision Judicial",
+   "semester": 10,
+   "isElective": true,
+   "groups": [
+    {
+     "number": "1",
+     "sessions": [
+      {
+       "day": "Lun",
+       "start": "06:30",
+       "end": "08:30",
+       "room": "309H"
+      }
+     ],
+     "teacher": null
+    }
+   ],
+   "periods": [
+    10
+   ],
+   "electiveCategories": [
+    "Electiva de Profundizacion (Gestion Judicial II)"
+   ]
+  },
+  {
+   "code": "65698",
+   "name": "Gestion de la Administracion de Justicia y Etica Judicial",
+   "semester": 10,
+   "isElective": true,
+   "groups": [
+    {
+     "number": "1",
+     "sessions": [
+      {
+       "day": "Jue",
+       "start": "18:30",
+       "end": "20:30",
+       "room": "101H"
+      }
+     ],
+     "teacher": null
+    }
+   ],
+   "periods": [
+    10
+   ],
+   "electiveCategories": [
+    "Electiva de Profundizacion (Gestion Judicial II)"
+   ]
+  },
+  {
+   "code": "65699",
+   "name": "Derecho, Hacienda Publica y Presupuesto",
+   "semester": 10,
+   "isElective": true,
+   "groups": [
+    {
+     "number": "1",
+     "sessions": [
+      {
+       "day": "Jue",
+       "start": "16:30",
+       "end": "18:30",
+       "room": "303H"
+      }
+     ],
+     "teacher": null
+    }
+   ],
+   "periods": [
+    10
+   ],
+   "electiveCategories": [
+    "Electiva de Profundizacion (Gestion Publica II)"
+   ]
+  },
+  {
+   "code": "65700",
+   "name": "Derecho, Gobierno y Politicas Publicas",
+   "semester": 10,
+   "isElective": true,
+   "groups": [
+    {
+     "number": "1",
+     "sessions": [
+      {
+       "day": "Mar",
+       "start": "14:30",
+       "end": "16:30",
+       "room": "202H"
+      }
+     ],
+     "teacher": null
+    }
+   ],
+   "periods": [
+    10
+   ],
+   "electiveCategories": [
+    "Electiva de Profundizacion (Gestion Publica II)"
+   ]
+  },
+  {
+   "code": "65940",
+   "name": "Derecho, Territorio y Descentralizacion",
+   "semester": 10,
+   "isElective": true,
+   "groups": [
+    {
+     "number": "1",
+     "sessions": [
+      {
+       "day": "Mar",
+       "start": "06:30",
+       "end": "08:30",
+       "room": "201H"
+      }
+     ],
+     "teacher": null
+    }
+   ],
+   "periods": [
+    10
+   ],
+   "electiveCategories": [
+    "Electiva de Profundizacion (Gestion Publica II)"
+   ]
+  },
+  {
+   "code": "65941",
+   "name": "Derecho Informatico y Nuevas Tecnologias",
+   "semester": 10,
+   "isElective": true,
+   "groups": [
+    {
+     "number": "1",
+     "sessions": [
+      {
+       "day": "Vie",
+       "start": "09:30",
+       "end": "12:30"
+      }
+     ],
+     "teacher": null
+    }
+   ],
+   "periods": [
+    10
+   ],
+   "electiveCategories": [
+    "Electiva de Profundizacion (Eje Transversal)"
+   ]
+  },
+  {
+   "code": "65942",
+   "name": "Comunicacion y Marketing Juridico",
+   "semester": 10,
+   "isElective": true,
+   "groups": [
+    {
+     "number": "1",
+     "sessions": [
+      {
+       "day": "Vie",
+       "start": "06:30",
+       "end": "09:30",
+       "room": "312H"
+      }
+     ],
+     "teacher": null
+    }
+   ],
+   "periods": [
+    10
+   ],
+   "electiveCategories": [
+    "Electiva de Profundizacion (Eje Transversal)"
+   ]
+  },
+  {
+   "code": "65943",
+   "name": "Gestion de Proyectos y Emprendimiento Juridico",
+   "semester": 10,
+   "isElective": true,
+   "groups": [
+    {
+     "number": "1",
+     "sessions": [
+      {
+       "day": "Lun",
+       "start": "18:30",
+       "end": "21:30",
+       "room": "213H"
+      }
+     ],
+     "teacher": null
+    }
+   ],
+   "periods": [
+    10
+   ],
+   "electiveCategories": [
+    "Electiva de Profundizacion (Eje Transversal)"
+   ]
+  },
+  {
+   "code": "65955",
+   "name": "Derecho y Democracia",
+   "semester": 10,
+   "isElective": true,
+   "groups": [
+    {
+     "number": "1",
+     "sessions": [
+      {
+       "day": "Jue",
+       "start": "16:30",
+       "end": "18:30",
+       "room": "213H"
+      }
+     ],
+     "teacher": null
+    }
+   ],
+   "periods": [
+    10
+   ],
+   "electiveCategories": [
+    "Electiva de Profundizacion en Filosofia del Derecho"
+   ]
+  },
+  {
+   "code": "65956",
+   "name": "Escuelas Ilusfilosoficas del Siglo Xx",
+   "semester": 10,
+   "isElective": true,
+   "groups": [
+    {
+     "number": "1",
+     "sessions": [
+      {
+       "day": "Jue",
+       "start": "18:30",
+       "end": "20:30",
+       "room": "317H"
+      }
+     ],
+     "teacher": null
+    }
+   ],
+   "periods": [
+    10
+   ],
+   "electiveCategories": [
+    "Electiva de Profundizacion en Filosofia del Derecho"
+   ]
+  },
+  {
+   "code": "65957",
+   "name": "Derecho y Teorias de la Justicia",
+   "semester": 10,
+   "isElective": true,
+   "groups": [
+    {
+     "number": "1",
+     "sessions": [
+      {
+       "day": "Vie",
+       "start": "16:30",
+       "end": "18:30",
+       "room": "105D"
+      }
+     ],
+     "teacher": null
+    }
+   ],
+   "periods": [
+    10
+   ],
+   "electiveCategories": [
+    "Electiva de Profundizacion en Filosofia del Derecho"
+   ]
+  }
+ ]
+}
