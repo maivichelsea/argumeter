@@ -19,7 +19,11 @@ export const EMPTY_PROFILE: StudentProfile = {
 };
 
 /** Respuestas del formulario: null = todavía sin responder. */
+export type StartMode = 'blank' | 'suggested';
+
 export interface OnboardingAnswers {
+  /** Cómo quiere empezar el horario: de cero o con uno sugerido. null = sin responder. */
+  startMode: StartMode | null;
   approvedAnswered: boolean;
   pendingAnswered: boolean;
   advanceAnswered: boolean;
@@ -66,7 +70,7 @@ const HISTORY_LIMIT = 50;
 
 const initial = {
   profile: EMPTY_PROFILE,
-  answers: { approvedAnswered: false, pendingAnswered: false, advanceAnswered: false },
+  answers: { startMode: null, approvedAnswered: false, pendingAnswered: false, advanceAnswered: false } as OnboardingAnswers,
   profileDone: false,
   schedule: { period: PERIOD, picks: {} } as Schedule,
   extraSubjects: [] as string[],
@@ -169,7 +173,7 @@ export const useStore = create<State>()(
         importShared: (data) =>
           set({
             profile: { ...EMPTY_PROFILE, ...data.profile },
-            answers: { approvedAnswered: true, pendingAnswered: true, advanceAnswered: true },
+            answers: { startMode: 'blank', approvedAnswered: true, pendingAnswered: true, advanceAnswered: true },
             profileDone: true,
             schedule: { period: PERIOD, picks: data.picks ?? {} },
             extraSubjects: data.extra ?? [],
@@ -190,7 +194,7 @@ export const useStore = create<State>()(
           ...current,
           ...p,
           profile: { ...EMPTY_PROFILE, ...p.profile },
-          answers: { ...current.answers, ...p.answers, ...(p.profileDone ? { approvedAnswered: true } : {}) },
+          answers: { ...current.answers, ...p.answers, ...(p.profileDone ? { approvedAnswered: true, startMode: p.answers?.startMode ?? 'blank' } : {}) },
         };
       },
       partialize: (s) => ({

@@ -6,14 +6,15 @@ import { Icon, type IconName } from '../../components/Icon';
 import { Logo } from '../../components/Logo';
 import { ResetButton } from '../../components/ResetButton';
 import { Button, Chip } from '../../components/ui';
-import { slotSummary, useStore } from '../../store/useStore';
-import { SEMESTER_NAMES } from '../schedule/useMySubjects';
+import { slotSummary, useStore, type StartMode } from '../../store/useStore';
+import { SEMESTER_NAMES, useMySubjects } from '../schedule/useMySubjects';
+import { generateSchedules } from '../schedule/conflicts';
 import { pendingPrerequisites } from '../schedule/prerequisites';
 import './onboarding.css';
 
-const TOTAL = 5;
+const TOTAL = 6;
 /** Pasos del formulario. */
-const S = { semester: 1, slots: 2, approved: 3, pending: 4, advance: 5, summary: 6 } as const;
+const S = { semester: 1, slots: 2, approved: 3, pending: 4, advance: 5, start: 6, summary: 7 } as const;
 
 const SLOT_OPTIONS: { value: TimeSlot; label: string; hint: string; icon: IconName; color: number }[] = [
   { value: 'manana', label: 'Mañana', hint: '6:00 a. m. – 12:00 m.', icon: 'sun', color: 0 },
@@ -49,6 +50,8 @@ export default function OnboardingPage() {
         return sem === 1 || (answers.pendingAnswered && (!profile.hasPending || profile.pendingSubjects.length > 0));
       case S.advance:
         return sem === 10 || (answers.advanceAnswered && (!profile.wantsAdvance || profile.advanceSubjects.length > 0));
+      case S.start:
+        return answers.startMode !== null;
       default:
         return true;
     }
@@ -180,7 +183,8 @@ export default function OnboardingPage() {
           {step === S.approved && renderApproved()}
           {step === S.pending && renderPending()}
           {step === S.advance && renderAdvance()}
-          {isSummary && <Summary onEdit={go} onDone={() => navigate('/horario')} />}
+          {step === S.start && renderStart()}
+          {isSummary && <Summary onEdit={go} onDone={(toast) => navigate('/horario', toast ? { state: { toast } } : undefined)} />}
         </div>
       </main>
 
@@ -312,13 +316,53 @@ export default function OnboardingPage() {
     );
   }
 
+  function renderStart() {
+    const options: { value: StartMode; title: string; hint: string; icon: IconName }[] = [
+      { value: 'blank', title: 'Empezar de cero', hint: 'Tú eliges el grupo de cada materia.', icon: 'calendar' },
+      {
+        value: 'suggested',
+        title: 'Ver un horario sugerido',
+        hint: 'Lo armamos sin cruces y en tu franja. Luego puedes cambiar lo que quieras.',
+        icon: 'sparkles',
+      },
+    ];
+    return (
+      <Question title="¿Cómo quieres empezar tu horario?" hint="Elijas lo que elijas, después puedes cambiar los grupos o pedir otras sugerencias.">
+        <div className="ob__yesno" role="radiogroup" aria-label="Cómo empezar">
+          {options.map((o) => {
+            const on = answers.startMode === o.value;
+            return (
+              <button
+                key={o.value}
+                type="button"
+                role="radio"
+                aria-checked={on}
+                className={`ob-card ob-card--row c${o.value === 'blank' ? 7 : 3} ${on ? 'is-selected' : ''}`}
+                onClick={() => setAnswers({ startMode: o.value })}
+              >
+                <span className="ob-card__icon">
+                  <Icon name={o.icon} size={22} />
+                </span>
+                <span className="ob-card__text">
+                  <span className="ob-card__title">{o.title}</span>
+                  <span className="ob-card__hint">{o.hint}</span>
+                </span>
+                <span className="ob-card__radio" aria-hidden="true" />
+              </button>
+            );
+          })}
+        </div>
+      </Question>
+    );
+  }
+
   function renderAdvance() {
     if (sem === 10) {
       return (
         <Question title="¿Te gustaría adelantar alguna materia?" hint="Si te queda espacio en el horario, puedes cursar materias del siguiente semestre.">
           <div className="notice notice--info">
             <Icon name="book" size={16} />
-            <span>Vas a décimo semestre: no hay materias siguientes para adelantar. Puedes finalizar.</span>
+            <span>Vas a décimo semestre: no hay materias siguientes para adelantar. Puedes continuar.</span>
           </div>
         </Question>
       );
@@ -435,8 +479,22 @@ function Check({
   );
 }
 
-function Summary({ onEdit, onDone }: { onEdit: (step: number) => void; onDone: () => void }) {
-  const { profile } = useStore();
+function Summary({ onEdit, onDone }: { onEdit: (step: number) => void; onDone: (toast?: string) => void }) {
+  const { profile, answers, applyPicks } = useStore();
+  const my = useMySubjects();
+  const suggested = answers.startMode === 'suggested';
+
+  const finish = () => {
+    if (!suggested) return onDone();
+    // Completa el horario con la mejor combinación, respetando los grupos que ya tenga elegidos.
+    const codes = my.list.filter((m) => !(m.slot && m.slot.code === m.subject.code)).map((m) => m.code);
+    const [best] = generateSchedules(codes, my.lookup, profile.timeSlots, { limit: 1, fixed: my.activePicks });
+    if (!best) return onDone('No encontramos una combinación sin cruces. Elige los grupos a mano.');
+    const changes = Object.fromEntries(Object.entries(best.picks).filter(([c, g]) => my.activePicks[c] !== g));
+    if (Object.keys(changes).length) applyPicks(changes);
+    const pending = codes.length - Object.keys(best.picks).length;
+    onDone(pending > 0 ? `Horario sugerido listo. Faltan ${pending} por definir.` : 'Este es tu horario sugerido. Puedes cambiar cualquier grupo.');
+  };
   const names = (codes: string[]) => codes.map((c) => repository.name(c)).join(', ');
   const rows: { label: string; value: string; step: number }[] = [
     { label: 'Semestre', value: `${SEMESTER_NAMES[profile.semester]} semestre`, step: S.semester },
@@ -455,6 +513,11 @@ function Summary({ onEdit, onDone }: { onEdit: (step: number) => void; onDone: (
       label: 'Adelantar',
       value: profile.semester === 10 ? 'No aplica' : profile.wantsAdvance ? names(profile.advanceSubjects) : 'Solo las de mi semestre',
       step: S.advance,
+    },
+    {
+      label: 'Empezar',
+      value: suggested ? 'Con un horario sugerido' : 'De cero',
+      step: S.start,
     },
   ];
   const candidates = [
@@ -504,8 +567,8 @@ function Summary({ onEdit, onDone }: { onEdit: (step: number) => void; onDone: (
           </div>
         ))}
       </dl>
-      <Button onClick={onDone} block>
-        Ver mis materias y armar horario <Icon name="arrowRight" size={17} />
+      <Button onClick={finish} block>
+        {suggested ? 'Ver mi horario sugerido' : 'Ver mis materias y armar horario'} <Icon name="arrowRight" size={17} />
       </Button>
       <ResetButton className="ob__reset" block />
     </section>

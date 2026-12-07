@@ -1,5 +1,5 @@
 import { useCallback, useEffect, useMemo, useState } from 'react';
-import { Link, Navigate, useNavigate } from 'react-router-dom';
+import { Link, Navigate, useLocation, useNavigate } from 'react-router-dom';
 import { repository } from '../../data/repository';
 import { DAYS, DAY_NAMES, type Day } from '../../data/types';
 import { Icon } from '../../components/Icon';
@@ -40,7 +40,8 @@ export default function SchedulePage() {
   const [hover, setHover] = useState<string | null>(null);
   const [exporting, setExporting] = useState(false);
   const [generating, setGenerating] = useState(false);
-  const [toast, setToast] = useState<string | null>(null);
+  const location = useLocation();
+  const [toast, setToast] = useState<string | null>(() => (location.state as { toast?: string } | null)?.toast ?? null);
   const [tab, setTab] = useState<'week' | 'subjects'>('week');
   const [sheetOpen, setSheetOpen] = useState(false);
   const [day, setDay] = useState<Day>(() => {
@@ -63,6 +64,11 @@ export default function SchedulePage() {
     () => list.find((m) => m.code === selected || m.slot?.code === selected) ?? list[0] ?? null,
     [list, selected],
   );
+
+  // El aviso que llega desde el formulario se muestra una sola vez (no al recargar).
+  useEffect(() => {
+    if ((location.state as { toast?: string } | null)?.toast) history.replaceState({ ...history.state, usr: null }, '');
+  }, [location.state]);
 
   useEffect(() => {
     if (!toast) return;
